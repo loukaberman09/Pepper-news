@@ -73,6 +73,16 @@
   ],
   "sectionNav": [
     {
+      "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
+      "en": "JUST IN: LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
+      "fr": "DERNIÈRE MINUTE : LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC"
+    },
+    {
+      "url": "https://x.com/MaggotX66/status/2128873730751234113",
+      "en": "JUST IN: LOUKA ANNOUNCES THE SANCTUARY BUSINESS PLAN",
+      "fr": "DERNIÈRE MINUTE : LOUKA ANNONCE LE PLAN D'AFFAIRES DU REFUGE"
+    },
+    {
       "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
       "en": "DEVELOPING: MONTRÉAL MAN VOWS COURT FIGHT TO KEEP RESCUED RACCOON",
       "fr": "EN DÉVELOPPEMENT : UN MONTRÉALAIS JURE DE SE BATTRE EN COUR POUR GARDER SON RATON LAVEUR RESCAPÉ"
@@ -337,6 +347,57 @@
   },
   "stories": [
     {
+      "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
+      "datetime": "2026-12-05",
+      "image": "images/narcity.jpg",
+      "en": {
+        "dateLabel": "5 Dec 2026",
+        "headline": "LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
+        "blurb": "Narcity Québec interviewed Louka Berman. The article says wildlife officers want to seize Pepper, and that Louka is living on the run rather than give him up. Louka told the outlet that no matter where he leaves Pepper in Montréal, Pepper always comes back.",
+        "imageAlt": "A split photo: Louka Berman, wearing headphones and sunglasses, holds Pepper the raccoon and waves; at right, Pepper sits on a bicycle."
+      },
+      "fr": {
+        "dateLabel": "5 déc. 2026",
+        "headline": "LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC",
+        "blurb": "Narcity Québec a interviewé Louka Berman. L'article raconte que la Protection de la faune veut saisir Pepper, et que Louka vit en cavale plutôt que de s'en séparer. Louka a dit au média que peu importe où il relâche Pepper dans Montréal, Pepper finit toujours par revenir.",
+        "imageAlt": "Une photo en deux parties : Louka Berman, avec écouteurs et lunettes fumées, tient Pepper, le raton laveur, et salue; à droite, Pepper est assis sur un vélo."
+      }
+    },
+    {
+      "url": "https://x.com/MaggotX66/status/2128873730751234113",
+      "datetime": "2026-12-04",
+      "image": "images/photogenic.jpg",
+      "en": {
+        "dateLabel": "4 Dec 2026",
+        "headline": "LOUKA ANNOUNCES THE SANCTUARY BUSINESS PLAN",
+        "blurb": "Louka announced the business plan for “Sanctuaire Faunique Pepper,” written in English and French, and he was going on an interview with Narcity Québec to discuss it. #SavePepper",
+        "imageAlt": "Pepper the raccoon, smiling, being held in someone's arms."
+      },
+      "fr": {
+        "dateLabel": "4 déc. 2026",
+        "headline": "LOUKA ANNONCE LE PLAN D'AFFAIRES DU REFUGE",
+        "blurb": "Louka a annoncé le plan d'affaires du « Sanctuaire Faunique Pepper », rédigé en anglais et en français, et il s'en allait à une entrevue avec Narcity Québec pour en parler. #SavePepper",
+        "imageAlt": "Pepper, le raton laveur, qui sourit, tenu dans les bras de quelqu'un."
+      }
+    },
+    {
+      "url": "https://x.com/MaggotX66/status/2127522214274629878",
+      "datetime": "2026-11-30",
+      "image": "images/postcard.jpg",
+      "en": {
+        "dateLabel": "30 Nov 2026",
+        "headline": "HAND-PAINTED POSTCARDS OF PEPPER ON A BIXI",
+        "blurb": "Louka posted that a local artist has been painting postcards of Pepper riding a BIXI Montréal bike, and thanked them for keeping Pepper alive forever with their art. The official Pepper account said one postcard will be given away at the end of each month. #SavePepper",
+        "imageAlt": "An artist holding a hand-painted postcard of Pepper the raccoon riding a red BIXI Montréal bike, with a Montréal heart Pepper seal."
+      },
+      "fr": {
+        "dateLabel": "30 nov. 2026",
+        "headline": "DES CARTES POSTALES PEINTES À LA MAIN : PEPPER SUR UN BIXI",
+        "blurb": "Louka a écrit qu'un artiste d'ici peint à la main des cartes postales de Pepper sur un BIXI de Montréal, et l'a remercié de garder Pepper vivant pour toujours avec son art. Le compte officiel de Pepper a dit qu'une carte postale sera offerte à la fin de chaque mois. #SavePepper",
+        "imageAlt": "Un artiste tient une carte postale peinte à la main de Pepper, le raton laveur, sur un BIXI rouge de Montréal, avec un sceau Montréal cœur Pepper."
+      }
+    },
+    {
       "url": "https://x.com/MaggotX66/status/2124275724035203369",
       "datetime": "2026-11-21",
       "en": {
@@ -430,34 +491,17 @@
       "image": "images/pantelis.jpg"
     },
     {
-      "url": "https://x.com/MaggotX66",
-      "datetime": "2026-05-01",
+      "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
+      "datetime": "2026-10-26",
       "en": {
-        "dateLabel": "May 2026",
-        "headline": "A CROSSBOW. A CONSTRUCTION SITE. A RESCUE.",
-        "blurb": "He says he found Pepper injured at a construction site, and that Pepper and the mother were shot with a crossbow. Every release, Pepper came back.",
-        "imageAlt": "Louka Berman holding Pepper outdoors. This is his profile photo, not a press handout."
+        "dateLabel": "26 Oct 2026",
+        "headline": "SHUT OUT OF THE REFUGE, VACCINATED ON THE RUN",
+        "blurb": "The Canadian Press: Pepper got a rabies shot near Saint-Damien after Refuge Nymous could not take Pepper in. The ministry calls euthanasia a last resort."
       },
       "fr": {
-        "dateLabel": "mai 2026",
-        "headline": "UNE ARBALÈTE. UN CHANTIER. UN SAUVETAGE.",
-        "blurb": "Il dit avoir trouvé Pepper blessé sur un chantier, et que Pepper et la mère ont été touchés par une arbalète. À chaque remise en liberté, Pepper revenait.",
-        "imageAlt": "Louka Berman tient Pepper dehors. C’est sa photo de profil, pas une photo de presse."
-      },
-      "image": "images/avatar.jpg"
-    },
-    {
-      "url": "https://montrealgazette.com/news/a-montreal-man-and-his-unconventional-pet-went-viral-now-pepper-the-raccoon-is-hiding-from-the-law/",
-      "datetime": "2026-10-07",
-      "en": {
-        "dateLabel": "Sept · Oct 2026",
-        "headline": "ONE BIKE RIDE MADE PEPPER FAMOUS. THEN CAME THE WARRANT.",
-        "blurb": "The September ride made him the raccoon guy. In October, officers searched the Plateau apartment. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
-      },
-      "fr": {
-        "dateLabel": "sept. · oct. 2026",
-        "headline": "UNE BALADE À VÉLO A RENDU PEPPER CÉLÈBRE. PUIS LE MANDAT.",
-        "blurb": "La balade de septembre en a fait le « raccoon guy ». En octobre, des agents ont fouillé l'appartement du Plateau. Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
+        "dateLabel": "26 oct. 2026",
+        "headline": "REFUSÉ PAR LE REFUGE, VACCINÉ EN CAVALE",
+        "blurb": "La Presse canadienne : Pepper a reçu un vaccin contre la rage près de Saint-Damien après que le Refuge Nymous n'a pas pu l'accueillir. Le ministère dit que l'euthanasie est un dernier recours."
       }
     },
     {
@@ -475,40 +519,114 @@
       }
     },
     {
-      "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
-      "datetime": "2026-10-26",
+      "url": "https://montrealgazette.com/news/a-montreal-man-and-his-unconventional-pet-went-viral-now-pepper-the-raccoon-is-hiding-from-the-law/",
+      "datetime": "2026-10-07",
       "en": {
-        "dateLabel": "26 Oct 2026",
-        "headline": "SHUT OUT OF THE REFUGE, VACCINATED ON THE RUN",
-        "blurb": "The Canadian Press: Pepper got a rabies shot near Saint-Damien after Refuge Nymous could not take Pepper in. The ministry calls euthanasia a last resort."
+        "dateLabel": "Sept · Oct 2026",
+        "headline": "ONE BIKE RIDE MADE PEPPER FAMOUS. THEN CAME THE WARRANT.",
+        "blurb": "The September ride made him the raccoon guy. In October, officers searched the Plateau apartment. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
       },
       "fr": {
-        "dateLabel": "26 oct. 2026",
-        "headline": "REFUSÉ PAR LE REFUGE, VACCINÉ EN CAVALE",
-        "blurb": "La Presse canadienne : Pepper a reçu un vaccin contre la rage près de Saint-Damien après que le Refuge Nymous n'a pas pu l'accueillir. Le ministère dit que l'euthanasie est un dernier recours."
+        "dateLabel": "sept. · oct. 2026",
+        "headline": "UNE BALADE À VÉLO A RENDU PEPPER CÉLÈBRE. PUIS LE MANDAT.",
+        "blurb": "La balade de septembre en a fait le « raccoon guy ». En octobre, des agents ont fouillé l'appartement du Plateau. Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
       }
+    },
+    {
+      "url": "https://x.com/MaggotX66",
+      "datetime": "2026-05-01",
+      "en": {
+        "dateLabel": "May 2026",
+        "headline": "A CROSSBOW. A CONSTRUCTION SITE. A RESCUE.",
+        "blurb": "He says he found Pepper injured at a construction site, and that Pepper and the mother were shot with a crossbow. Every release, Pepper came back.",
+        "imageAlt": "Louka Berman holding Pepper outdoors. This is his profile photo, not a press handout."
+      },
+      "fr": {
+        "dateLabel": "mai 2026",
+        "headline": "UNE ARBALÈTE. UN CHANTIER. UN SAUVETAGE.",
+        "blurb": "Il dit avoir trouvé Pepper blessé sur un chantier, et que Pepper et la mère ont été touchés par une arbalète. À chaque remise en liberté, Pepper revenait.",
+        "imageAlt": "Louka Berman tient Pepper dehors. C’est sa photo de profil, pas une photo de presse."
+      },
+      "image": "images/avatar.jpg"
     }
   ],
   "latest": [
     {
+      "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
+      "en": {
+        "dateLabel": "5 Dec 2026",
+        "label": "JUST IN: Louka and Pepper featured in Narcity Québec"
+      },
+      "fr": {
+        "dateLabel": "5 déc. 2026",
+        "label": "DERNIÈRE MINUTE : Louka et Pepper en vedette dans Narcity Québec"
+      }
+    },
+    {
+      "url": "https://x.com/MaggotX66/status/2128873730751234113",
+      "en": {
+        "dateLabel": "4 Dec 2026",
+        "label": "JUST IN: Louka announces the sanctuary business plan"
+      },
+      "fr": {
+        "dateLabel": "4 déc. 2026",
+        "label": "DERNIÈRE MINUTE : Louka annonce le plan d'affaires du refuge"
+      }
+    },
+    {
+      "url": "https://x.com/MaggotX66/status/2127522214274629878",
+      "en": {
+        "dateLabel": "30 Nov 2026",
+        "label": "Hand-painted postcards of Pepper on a BIXI, with a monthly giveaway"
+      },
+      "fr": {
+        "dateLabel": "30 nov. 2026",
+        "label": "Des cartes postales peintes à la main : Pepper sur un BIXI, offertes chaque mois"
+      }
+    },
+    {
       "url": "https://x.com/MaggotX66/status/2124275724035203369",
-      "en": { "dateLabel": "21 Nov 2026", "label": "JUST IN: Pepper is back and stronger than ever" },
-      "fr": { "dateLabel": "21 nov. 2026", "label": "DERNIÈRE MINUTE : Pepper est de retour, plus fort que jamais" }
+      "en": {
+        "dateLabel": "21 Nov 2026",
+        "label": "JUST IN: Pepper is back and stronger than ever"
+      },
+      "fr": {
+        "dateLabel": "21 nov. 2026",
+        "label": "DERNIÈRE MINUTE : Pepper est de retour, plus fort que jamais"
+      }
     },
     {
       "url": "https://x.com/MaggotX66/status/2124193448672608423",
-      "en": { "dateLabel": "21 Nov 2026", "label": "Pepper is Back!!!" },
-      "fr": { "dateLabel": "21 nov. 2026", "label": "Pepper est de retour" }
+      "en": {
+        "dateLabel": "21 Nov 2026",
+        "label": "Pepper is Back!!!"
+      },
+      "fr": {
+        "dateLabel": "21 nov. 2026",
+        "label": "Pepper est de retour"
+      }
     },
     {
       "url": "https://x.com/MaggotX66/status/2123523785466794319",
-      "en": { "dateLabel": "19 Nov 2026", "label": "Livestream: Pepper left in the forest" },
-      "fr": { "dateLabel": "19 nov. 2026", "label": "Livestream : Pepper laissée en forêt" }
+      "en": {
+        "dateLabel": "19 Nov 2026",
+        "label": "Livestream: Pepper left in the forest"
+      },
+      "fr": {
+        "dateLabel": "19 nov. 2026",
+        "label": "Livestream : Pepper laissée en forêt"
+      }
     },
     {
       "url": "https://x.com/MaggotX66/status/2123014916147695761",
-      "en": { "dateLabel": "18 Nov 2026", "label": "Louka says Pepper no longer lives with him" },
-      "fr": { "dateLabel": "18 nov. 2026", "label": "Louka dit que Pepper ne vit plus chez lui" }
+      "en": {
+        "dateLabel": "18 Nov 2026",
+        "label": "Louka says Pepper no longer lives with him"
+      },
+      "fr": {
+        "dateLabel": "18 nov. 2026",
+        "label": "Louka dit que Pepper ne vit plus chez lui"
+      }
     },
     {
       "url": "https://x.com/MaggotX66/status/2119934027876405388",
@@ -578,6 +696,17 @@
     }
   ],
   "press": [
+    {
+      "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
+      "en": {
+        "time": "Narcity Québec · 5 Dec",
+        "label": "Louka and Pepper featured in Narcity Québec"
+      },
+      "fr": {
+        "time": "Narcity Québec · 5 déc.",
+        "label": "Louka et Pepper en vedette dans Narcity Québec"
+      }
+    },
     {
       "url": "https://ici.radio-canada.ca/nouvelle/2296366/raton-laveur-pepper-montreal-domestique-autorites",
       "fr": {

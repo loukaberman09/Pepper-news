@@ -30,6 +30,24 @@
     if (el) el.innerHTML = html;
   }
 
+  function sortStoriesNewestFirst(stories) {
+    if (!stories || !stories.length) return stories || [];
+    return stories
+      .map(function (item, index) {
+        return { item: item, index: index };
+      })
+      .sort(function (a, b) {
+        var da = a.item && a.item.datetime ? String(a.item.datetime) : "";
+        var db = b.item && b.item.datetime ? String(b.item.datetime) : "";
+        if (da !== db) return da < db ? 1 : -1;
+        return a.index - b.index;
+      })
+      .map(function (entry) {
+        return entry.item;
+      });
+  }
+
+
   var tickerResizeBound = false;
 
   function prefersReducedMotion() {
@@ -245,7 +263,7 @@
     }
 
     if (data.stories) {
-      fill("js-river", data.stories.map(function (item) {
+      fill("js-river", sortStoriesNewestFirst(data.stories).map(function (item) {
         var loc = item[lang] || item.en || {};
         var hasImage = !!item.image;
         var img = hasImage

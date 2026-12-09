@@ -67,7 +67,16 @@
     var cls = opts.imgClass ? ' class="' + esc(opts.imgClass) + '"' : "";
     var wh = dim[0] ? ' width="' + dim[0] + '" height="' + dim[1] + '"' : "";
     var priority = opts.eager ? ' fetchpriority="high"' : ' loading="lazy"';
+    var sources = "";
+    if (opts.eager && file === "road.jpg") {
+      var dir = jpg.slice(0, jpg.lastIndexOf("/") + 1);
+      sources =
+        '<source media="(max-width: 720px)" srcset="' + esc(dir + "road-m.webp") + '" type="image/webp">' +
+        '<source media="(max-width: 720px)" srcset="' + esc(dir + "road-m.jpg") + '" type="image/jpeg">';
+      wh = ' width="800" height="450"';
+    }
     return "<picture>" +
+      sources +
       '<source srcset="' + esc(webp) + '" type="image/webp">' +
       "<img" + cls + ' src="' + esc(jpg) + '" alt="' + esc(alt || "") + '"' + wh + ' decoding="async"' + priority + ">" +
       "</picture>";
@@ -303,7 +312,7 @@
       }).join(""));
     }
 
-    if (data.lead) {
+    if (data.lead && !document.querySelector("#js-lead img[fetchpriority='high']")) {
       var lead = data.lead;
       fill("js-lead",
         '<article class="lead">' +

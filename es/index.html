@@ -21,10 +21,13 @@
   <link rel="alternate" hreflang="fr" href="https://pepper-news-nu.vercel.app/fr/">
   <link rel="alternate" hreflang="es" href="https://pepper-news-nu.vercel.app/es/">
   <link rel="alternate" hreflang="x-default" href="https://pepper-news-nu.vercel.app/">
+  <link rel="preload" as="image" href="../images/road-m.webp" type="image/webp" media="(max-width: 720px)" fetchpriority="high">
+  <link rel="preload" as="image" href="../images/road.webp" type="image/webp" media="(min-width: 721px)" fetchpriority="high">
   <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;600;700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto:wght@400;500;600;700;900&display=swap"></noscript>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -98,7 +101,7 @@
           <div id="js-lead">
           <article class="lead">
             <a class="m" href="https://x.com/MaggotX66/status/2119934027876405388">
-              <picture><source srcset="../images/road.webp" type="image/webp"><img src="../images/road.jpg" alt="Pepper, el mapache, con los brazos abiertos, en el regazo de Louka Berman durante el viaje hacia el refugio." width="1280" height="888" decoding="async" fetchpriority="high"></picture>
+              <picture><source media="(max-width: 720px)" srcset="../images/road-m.webp" type="image/webp"><source media="(max-width: 720px)" srcset="../images/road-m.jpg" type="image/jpeg"><source srcset="../images/road.webp" type="image/webp"><img src="../images/road.jpg" alt="Pepper, el mapache, con los brazos abiertos, en el regazo de Louka Berman durante el viaje hacia el refugio." width="800" height="450" decoding="async" fetchpriority="high"></picture>
               <p class="kicker"><span>EN FUGA</span></p>
             </a>
             <div class="info">

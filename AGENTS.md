@@ -1,6 +1,6 @@
 # AGENTS.md — Pepper News maintenance playbook
 
-**Goal:** Keep [Pepper News](https://thanoswon96-ai.github.io/Pepper-news) current with real news about **Pepper the raccoon** and **Louka Berman** (Montréal; [X @MaggotX66](https://x.com/MaggotX66)), in **English** and **Québec French**, without changing design unless Louka asks.
+**Goal:** Keep [Pepper News](https://thanoswon96-ai.github.io/Pepper-news) current with real news about **Pepper the raccoon** and **Louka Berman** (in Québec; [X @MaggotX66](https://x.com/MaggotX66)), in **English** and **Québec French**, without changing design unless Louka asks.
 
 **Repository shape:** Static site. **Story updates go in `stories.json`** (English and Québec French fields in the same entry). `stories.js` draws the page. `index.html` and `fr/index.html` are the page shells. No build step. GitHub Pages deploys when `main` changes.
 
@@ -26,10 +26,11 @@ See **[docs/sources.md](./docs/sources.md)** for starting links and search terms
 
 - Publish only facts **confirmed by Louka or a credible linked source**.
 - **Link sources** in the HTML (`href` on rows, headlines, and cards) and **list them again in the PR body**.
-- **Never invent** quotes, dollar amounts, dates, legal outcomes, or “insider” details.
+- **Never invent** quotes, dollar amounts, dates, or “insider” details.
 - If something is plausible but unconfirmed: **do not** put it in the lead story; either skip it or use clearly hedged wording (“Louka has not confirmed…”) only when Louka allows that framing.
 - **Photos / video:** use Louka’s own media, official embeds, or properly credited press — save new images to `images/` only when Louka provides them or rights are clear.
-- **Legal / court:** no statement of guilt or conviction unless reported by press; “charged,” “vows to fight,” etc. must match articles.
+- **Location:** au Québec / in Québec / en Québec only.
+- **Never reference past legal events.**
 - **Crypto:** no live price claims, no promises of profit; fee totals are **dated quotes from interviews**, not balances (see existing `$PEPPER` sidebar copy).
 
 ---
@@ -37,7 +38,7 @@ See **[docs/sources.md](./docs/sources.md)** for starting links and search terms
 ## 3. Editorial voice
 
 - **Tone:** cable TV breaking news — urgent, dramatic, punchy headlines (often ALL CAPS in nav and `h3`s).
-- **Stance:** firmly on Pepper’s and Louka’s side — the refuge mission, #SavePepper, against seizure/euthanasia — **without fabricating events**.
+- **Stance:** firmly on Pepper’s and Louka’s side — the refuge mission, #SavePepper — **without fabricating events**.
 - **Dek / blurbs:** short, vivid, honest; hashtag `#SavePepper` where it fits naturally.
 - **French:** natural **Québec French**, not literal word-for-word translation; keep the same facts and links as EN.
 
@@ -143,7 +144,7 @@ Read the pages side by side before opening a PR.
 ## 6. Suggested cadence
 
 - **Check sources** daily when Pepper is in the news cycle; otherwise every few days.
-- **Update when there is real news** — new Louka post, interview, court development, sanctuary milestone, major press piece.
+- **Update when there is real news** — new Louka post, interview, sanctuary milestone, major press piece.
 - **Lead story:** promote only the most important confirmed item.
 - **River + Latest:** add each significant item; trim or demote only when the page gets too long (ask Louka before deleting old rows).
 - **Do not** churn tickers or headlines without substance (avoid “update for update’s sake”).
@@ -195,6 +196,6 @@ Read the pages side by side before opening a PR.
 
 ## 10. Humans
 
-Louka Berman — Pepper’s human, Montréal — [@MaggotX66](https://x.com/MaggotX66).
+Louka Berman — Pepper’s human, in Québec — [@MaggotX66](https://x.com/MaggotX66).
 
 For repo editing without an agent, see **[README.md](./README.md)**.

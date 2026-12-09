@@ -1,6 +1,6 @@
 # Pepper News
 
-**Pepper News** is a static, cable-news-style website about **Pepper the raccoon** and **Louka Berman** (Montréal; [X @MaggotX66](https://x.com/MaggotX66)). It tells the story in dramatic “breaking news” voice, links to real sources, and rallies support for Pepper and the refuge mission.
+**Pepper News** is a static, cable-news-style website about **Pepper the raccoon** and **Louka Berman** (in Québec; [X @MaggotX66](https://x.com/MaggotX66)). It tells the story in dramatic “breaking news” voice, links to real sources, and rallies support for Pepper and the refuge mission.
 
 - **English:** [https://thanoswon96-ai.github.io/Pepper-news](https://thanoswon96-ai.github.io/Pepper-news)
 - **Français (Québec):** [https://thanoswon96-ai.github.io/Pepper-news/fr/](https://thanoswon96-ai.github.io/Pepper-news/fr/)

@@ -3,13 +3,13 @@
   "meta": {
     "en": {
       "title": "Pepper News — Still on the Run",
-      "description": "Pepper the raccoon is still with Louka Berman. The mission is a refuge. On the run, helping others along the way. #SavePepper",
+      "description": "Pepper the raccoon. The mission is a refuge. On the run, helping others along the way. #SavePepper",
       "ogTitle": "RACCOON FUGITIVE STILL AT LARGE",
       "ogDescription": "On the run, helping others along the way. #SavePepper"
     },
     "fr": {
       "title": "Pepper News — Toujours en cavale",
-      "description": "Pepper, le raton laveur, est toujours avec Louka Berman. La mission est un refuge. En cavale, à aider les autres en chemin. #SavePepper",
+      "description": "Pepper, le raton laveur. La mission est un refuge. En cavale, à aider les autres en chemin. #SavePepper",
       "ogTitle": "RATON LAVEUR EN FUITE — TOUJOURS INTROUVABLE",
       "ogDescription": "En cavale, à aider les autres en chemin. #SavePepper"
     }
@@ -42,8 +42,8 @@
     },
     {
       "url": "#story",
-      "en": "STILL FREE: Pepper remains with Louka",
-      "fr": "TOUJOURS LIBRE : Pepper reste avec Louka"
+      "en": "STILL FREE: Pepper still on the run",
+      "fr": "TOUJOURS LIBRE : Pepper toujours en cavale"
     },
     {
       "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
@@ -52,8 +52,8 @@
     },
     {
       "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "en": "REFUGE: Mont-Blanc site planned for up to 15 animals",
-      "fr": "REFUGE : site à Mont-Blanc prévu pour jusqu'à 15 animaux"
+      "en": "REFUGE: Québec site planned for up to 15 animals",
+      "fr": "REFUGE : site au Québec prévu pour jusqu'à 15 animaux"
     },
     {
       "url": "https://www.change.org/p/stop-the-killing-of-pepper-the-montreal-raccoon",
@@ -84,8 +84,8 @@
     },
     {
       "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
-      "en": "DEVELOPING: MONTRÉAL MAN VOWS COURT FIGHT TO KEEP RESCUED RACCOON",
-      "fr": "EN DÉVELOPPEMENT : UN MONTRÉALAIS JURE DE SE BATTRE EN COUR POUR GARDER SON RATON LAVEUR RESCAPÉ"
+      "en": "DEVELOPING: MAN VOWS COURT FIGHT TO KEEP RESCUED RACCOON",
+      "fr": "EN DÉVELOPPEMENT : UN HOMME JURE DE SE BATTRE EN COUR POUR GARDER SON RATON LAVEUR RESCAPÉ"
     },
     {
       "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
@@ -99,8 +99,8 @@
     },
     {
       "url": "https://podcasts.apple.com/ca/podcast/pet-raccoon-fugitive-trump-drama-montreal-chaos/id903900287?i=1000799462701",
-      "en": "WATCH: PEPPER GOES LIVE ON MONTRÉAL'S BIGGEST SHOW",
-      "fr": "À VOIR : PEPPER EN DIRECT DANS L'UNE DES PLUS GROSSES ÉMISSIONS DE MONTRÉAL"
+      "en": "WATCH: PEPPER GOES LIVE ON ONE OF QUÉBEC'S BIGGEST SHOWS",
+      "fr": "À VOIR : PEPPER EN DIRECT DANS L'UNE DES PLUS GROSSES ÉMISSIONS DU QUÉBEC"
     },
     {
       "url": "#coin",
@@ -149,8 +149,8 @@
       "fr": "RATON LAVEUR EN FUITE — TOUJOURS INTROUVABLE"
     },
     "dek": {
-      "en": "Officers raided the apartment. Pepper was already gone. Shot with a crossbow as a baby, hunted by a warrant, still free and still with Louka, and fighting for a refuge where no animal has to run. #SavePepper",
-      "fr": "Les agents ont fait une descente dans l’appartement. Pepper était déjà parti. Touché par une arbalète bébé, visé par un mandat, toujours libre et toujours avec Louka, et en train de se battre pour un refuge où aucun animal n’a à fuir. #SavePepper"
+      "en": "Officers raided the apartment. Pepper was already gone. Shot with a crossbow as a baby, hunted by a warrant, still free, and fighting for a refuge where no animal has to run. #SavePepper",
+      "fr": "Les agents ont fait une descente dans l’appartement. Pepper était déjà parti. Touché par une arbalète bébé, visé par un mandat, toujours libre, et en train de se battre pour un refuge où aucun animal n’a à fuir. #SavePepper"
     }
   },
   "hotTopics": [
@@ -171,8 +171,8 @@
     },
     {
       "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "en": "Mont-Blanc",
-      "fr": "Mont-Blanc"
+      "en": "Québec",
+      "fr": "Québec"
     },
     {
       "url": "#coin",
@@ -204,8 +204,8 @@
       "related": [
         {
           "url": "https://www.thebeat925.ca/audio/813011/viral-montreal-raccoon-pepper-visits-the-beat-breakfast-club",
-          "en": "He used the show to ask for a Montréal refuge with the mayor. #SavePepper",
-          "fr": "Il a utilisé l'émission pour demander un refuge à Montréal, avec le maire. #SavePepper"
+          "en": "He used the show to ask for a refuge in Québec with the mayor. #SavePepper",
+          "fr": "Il a utilisé l'émission pour demander un refuge au Québec, avec le maire. #SavePepper"
         }
       ],
       "imageClass": "pos-beat"
@@ -222,8 +222,8 @@
         "fr": "BALADO"
       },
       "headline": {
-        "en": "ON MONTRÉAL'S BIGGEST SHOW, LOUKA MAKES PEPPER A PROMISE",
-        "fr": "SUR L'UNE DES PLUS GROSSES ÉMISSIONS DE MONTRÉAL, LOUKA FAIT UNE PROMESSE À PEPPER"
+        "en": "ON ONE OF QUÉBEC'S BIGGEST SHOWS, LOUKA MAKES PEPPER A PROMISE",
+        "fr": "SUR L'UNE DES PLUS GROSSES ÉMISSIONS DU QUÉBEC, LOUKA FAIT UNE PROMESSE À PEPPER"
       },
       "related": [
         {
@@ -316,8 +316,8 @@
         "fr": "LE MEME"
       },
       "headline": {
-        "en": "MONTRÉAL SUITS UP FOR PEPPER",
-        "fr": "MONTRÉAL EN COSTUME DE RATON POUR PEPPER"
+        "en": "FANS SUIT UP FOR PEPPER",
+        "fr": "LES FANS EN COSTUME DE RATON POUR PEPPER"
       },
       "related": [
         {
@@ -333,16 +333,16 @@
     "url": "https://x.com/MaggotX66/status/2117172145344180280",
     "image": "images/heading.webp",
     "imageAlt": {
-      "en": "A poster Louka shared: a man and a raccoon over a Montréal skyline, with the words $PEPPER.",
-      "fr": "Une affiche partagée par Louka : un homme et un raton laveur au-dessus du ciel de Montréal, avec les mots $PEPPER."
+      "en": "A poster Louka shared: a man and a raccoon over a city skyline, with the words $PEPPER.",
+      "fr": "Une affiche partagée par Louka : un homme et un raton laveur au-dessus d’un ciel de ville, avec les mots $PEPPER."
     },
     "headline": {
       "en": "THE HOME PEPPER IS FIGHTING FOR",
       "fr": "LA MAISON POUR LAQUELLE PEPPER SE BAT"
     },
     "credit": {
-      "en": "Art, not a photograph. He posted it on the way to Pantelis and credited his mom and Montréal contractor Construction A4.",
-      "fr": "Une illustration, pas une photo. Il l'a publiée en route vers Pantelis et a nommé sa mère et l'entrepreneur montréalais Construction A4."
+      "en": "Art, not a photograph. He posted it on the way to Pantelis.",
+      "fr": "Une illustration, pas une photo. Il l'a publiée en route vers Pantelis."
     }
   },
   "stories": [
@@ -353,13 +353,13 @@
       "en": {
         "dateLabel": "5 Dec 2026",
         "headline": "LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
-        "blurb": "Narcity Québec interviewed Louka Berman. The article says wildlife officers want to seize Pepper, and that Louka is living on the run rather than give him up. Louka told the outlet that no matter where he leaves Pepper in Montréal, Pepper always comes back.",
+        "blurb": "Narcity Québec interviewed Louka Berman. The article says wildlife officers want to seize Pepper, and that Louka is living on the run. Louka told the outlet that Pepper always comes back.",
         "imageAlt": "A split photo: Louka Berman, wearing headphones and sunglasses, holds Pepper the raccoon and waves; at right, Pepper sits on a bicycle."
       },
       "fr": {
         "dateLabel": "5 déc. 2026",
         "headline": "LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC",
-        "blurb": "Narcity Québec a interviewé Louka Berman. L'article raconte que la Protection de la faune veut saisir Pepper, et que Louka vit en cavale plutôt que de s'en séparer. Louka a dit au média que peu importe où il relâche Pepper dans Montréal, Pepper finit toujours par revenir.",
+        "blurb": "Narcity Québec a interviewé Louka Berman. L'article raconte que la Protection de la faune veut saisir Pepper, et que Louka vit en cavale. Louka a dit au média que Pepper finit toujours par revenir.",
         "imageAlt": "Une photo en deux parties : Louka Berman, avec écouteurs et lunettes fumées, tient Pepper, le raton laveur, et salue; à droite, Pepper est assis sur un vélo."
       }
     },
@@ -386,15 +386,15 @@
       "image": "images/postcard.webp",
       "en": {
         "dateLabel": "30 Nov 2026",
-        "headline": "HAND-PAINTED POSTCARDS OF PEPPER ON A BIXI",
-        "blurb": "Louka posted that a local artist has been painting postcards of Pepper riding a BIXI Montréal bike, and thanked them for keeping Pepper alive forever with their art. The official Pepper account said one postcard will be given away at the end of each month. #SavePepper",
-        "imageAlt": "An artist holding a hand-painted postcard of Pepper the raccoon riding a red BIXI Montréal bike, with a Montréal heart Pepper seal."
+        "headline": "HAND-PAINTED POSTCARDS OF PEPPER ON A BIKE",
+        "blurb": "Louka posted that a local artist has been painting postcards of Pepper riding a bike, and thanked them for keeping Pepper alive forever with their art. The official Pepper account said one postcard will be given away at the end of each month. #SavePepper",
+        "imageAlt": "An artist holding a hand-painted postcard of Pepper the raccoon riding a red bike, with a heart-shaped Pepper seal."
       },
       "fr": {
         "dateLabel": "30 nov. 2026",
-        "headline": "DES CARTES POSTALES PEINTES À LA MAIN : PEPPER SUR UN BIXI",
-        "blurb": "Louka a écrit qu'un artiste d'ici peint à la main des cartes postales de Pepper sur un BIXI de Montréal, et l'a remercié de garder Pepper vivant pour toujours avec son art. Le compte officiel de Pepper a dit qu'une carte postale sera offerte à la fin de chaque mois. #SavePepper",
-        "imageAlt": "Un artiste tient une carte postale peinte à la main de Pepper, le raton laveur, sur un BIXI rouge de Montréal, avec un sceau Montréal cœur Pepper."
+        "headline": "DES CARTES POSTALES PEINTES À LA MAIN : PEPPER SUR UN VÉLO",
+        "blurb": "Louka a écrit qu'un artiste d'ici peint à la main des cartes postales de Pepper sur un vélo, et l'a remercié de garder Pepper vivant pour toujours avec son art. Le compte officiel de Pepper a dit qu'une carte postale sera offerte à la fin de chaque mois. #SavePepper",
+        "imageAlt": "Un artiste tient une carte postale peinte à la main de Pepper, le raton laveur, sur un vélo rouge, avec un sceau en forme de cœur Pepper."
       }
     },
     {
@@ -447,13 +447,13 @@
       "datetime": "2026-11-18",
       "en": {
         "dateLabel": "18 Nov 2026",
-        "headline": "HARASSMENT, AND PEPPER NO LONGER LIVES WITH LOUKA",
-        "blurb": "Louka wrote that harassment had gotten to the point where he no longer felt safe, and that Pepper does not live with Louka anymore. Louka said he would go live in 10 minutes."
+        "headline": "HARASSMENT",
+        "blurb": "Louka wrote that harassment had gotten to the point where he no longer felt safe. Louka said he would go live in 10 minutes."
       },
       "fr": {
         "dateLabel": "18 nov. 2026",
-        "headline": "DU HARCÈLEMENT, ET PEPPER NE VIT PLUS CHEZ LOUKA",
-        "blurb": "Louka a écrit que le harcèlement était rendu au point où il ne se sentait plus en sécurité, et que Pepper ne vit plus chez Louka. Louka a dit qu’il allait passer en direct dans 10 minutes."
+        "headline": "DU HARCÈLEMENT",
+        "blurb": "Louka a écrit que le harcèlement était rendu au point où il ne se sentait plus en sécurité. Louka a dit qu’il allait passer en direct dans 10 minutes."
       }
     },
     {
@@ -478,14 +478,14 @@
       "datetime": "2026-11-02",
       "en": {
         "dateLabel": "2 Nov 2026",
-        "headline": "A WAY HOME: MONT-BLANC NOW, MONTRÉAL NEXT",
-        "blurb": "After Pantelis he named a temporary rehab in Mont-Blanc, with coaching from Refuge Nymous, Construction A4, and his mom. Up to 15 animals, he has said.",
+        "headline": "A WAY HOME",
+        "blurb": "After Pantelis he named a temporary rehab in Québec, with coaching from Refuge Nymous. Up to 15 animals, he has said.",
         "imageAlt": "A raccoon held up in front of a microphone, beside a man with curly grey hair and a grey beard who wears black headphones and a blue plaid shirt, against a blue wall."
       },
       "fr": {
         "dateLabel": "2 nov. 2026",
-        "headline": "UN CHEMIN VERS LA MAISON : MONT-BLANC D'ABORD, MONTRÉAL ENSUITE",
-        "blurb": "Après Pantelis, il a nommé un refuge temporaire à Mont-Blanc, avec les conseils du Refuge Nymous, de Construction A4 et de sa mère. Jusqu'à 15 animaux, a-t-il dit.",
+        "headline": "UN CHEMIN VERS LA MAISON",
+        "blurb": "Après Pantelis, il a nommé un refuge temporaire au Québec, avec les conseils du Refuge Nymous. Jusqu'à 15 animaux, a-t-il dit.",
         "imageAlt": "Un raton laveur tenu devant un micro, à côté d'un homme aux cheveux gris bouclés et à la barbe grise, qui porte un casque noir et une chemise à carreaux bleue, devant un mur bleu."
       },
       "image": "images/pantelis.webp"
@@ -496,12 +496,12 @@
       "en": {
         "dateLabel": "26 Oct 2026",
         "headline": "SHUT OUT OF THE REFUGE, VACCINATED ON THE RUN",
-        "blurb": "The Canadian Press: Pepper got a rabies shot near Saint-Damien after Refuge Nymous could not take Pepper in. The ministry calls euthanasia a last resort."
+        "blurb": "The Canadian Press: Pepper got a rabies shot after Refuge Nymous could not take Pepper in. The ministry calls euthanasia a last resort."
       },
       "fr": {
         "dateLabel": "26 oct. 2026",
         "headline": "REFUSÉ PAR LE REFUGE, VACCINÉ EN CAVALE",
-        "blurb": "La Presse canadienne : Pepper a reçu un vaccin contre la rage près de Saint-Damien après que le Refuge Nymous n'a pas pu l'accueillir. Le ministère dit que l'euthanasie est un dernier recours."
+        "blurb": "La Presse canadienne : Pepper a reçu un vaccin contre la rage après que le Refuge Nymous n'a pas pu l'accueillir. Le ministère dit que l'euthanasie est un dernier recours."
       }
     },
     {
@@ -524,12 +524,12 @@
       "en": {
         "dateLabel": "Sept · Oct 2026",
         "headline": "ONE BIKE RIDE MADE PEPPER FAMOUS. THEN CAME THE WARRANT.",
-        "blurb": "The September ride made him the raccoon guy. In October, officers searched the Plateau apartment. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
+        "blurb": "The September ride made him the raccoon guy. In October, officers searched the apartment. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
       },
       "fr": {
         "dateLabel": "sept. · oct. 2026",
         "headline": "UNE BALADE À VÉLO A RENDU PEPPER CÉLÈBRE. PUIS LE MANDAT.",
-        "blurb": "La balade de septembre en a fait le « raccoon guy ». En octobre, des agents ont fouillé l'appartement du Plateau. Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
+        "blurb": "La balade de septembre en a fait le « raccoon guy ». En octobre, des agents ont fouillé l'appartement. Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
       }
     },
     {
@@ -577,11 +577,11 @@
       "url": "https://x.com/MaggotX66/status/2127522214274629878",
       "en": {
         "dateLabel": "30 Nov 2026",
-        "label": "Hand-painted postcards of Pepper on a BIXI, with a monthly giveaway"
+        "label": "Hand-painted postcards of Pepper on a bike, with a monthly giveaway"
       },
       "fr": {
         "dateLabel": "30 nov. 2026",
-        "label": "Des cartes postales peintes à la main : Pepper sur un BIXI, offertes chaque mois"
+        "label": "Des cartes postales peintes à la main : Pepper sur un vélo, offertes chaque mois"
       }
     },
     {
@@ -621,11 +621,11 @@
       "url": "https://x.com/MaggotX66/status/2123014916147695761",
       "en": {
         "dateLabel": "18 Nov 2026",
-        "label": "Louka says Pepper no longer lives with him"
+        "label": "Louka talks about the harassment"
       },
       "fr": {
         "dateLabel": "18 nov. 2026",
-        "label": "Louka dit que Pepper ne vit plus chez lui"
+        "label": "Louka parle du harcèlement"
       }
     },
     {
@@ -676,11 +676,11 @@
       "url": "https://x.com/MaggotX66/status/2117306463773393124",
       "en": {
         "dateLabel": "2 Nov 2026",
-        "label": "The Mont-Blanc plan"
+        "label": "The refuge plan"
       },
       "fr": {
         "dateLabel": "2 nov. 2026",
-        "label": "Le plan Mont-Blanc"
+        "label": "Le plan du refuge"
       }
     },
     {

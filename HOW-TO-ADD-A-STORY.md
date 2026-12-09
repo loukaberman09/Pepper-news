@@ -4,7 +4,7 @@ You only need to edit **one file**: `stories.json`.
 
 Add the English, Québec French, and Mexican Spanish wording in that same entry, so the three languages stay in sync. Do not add a story unless it is a confirmed fact (from Louka, or from a linked news article or his public post).
 
-Spanish goes in an `"es"` object (Mexican Spanish, es-MX). Pepper is «él». Location: au Québec / in Québec / en Québec only. Never reference past legal events. Do not say Louka owns Pepper, and do not name relatives. If a line cannot be published without breaking those rules, leave that line out instead of rewriting it.
+Spanish goes in an `"es"` object (Mexican Spanish, es-MX). Pepper is «él». Location: au Québec / in Québec / en Québec only. Do not say Louka owns Pepper, and do not name relatives. If a line cannot be published without breaking those rules, leave that line out instead of rewriting it.
 
 Do not invent quotes, dates, or dollar amounts.
 

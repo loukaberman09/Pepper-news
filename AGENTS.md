@@ -30,7 +30,6 @@ See **[docs/sources.md](./docs/sources.md)** for starting links and search terms
 - If something is plausible but unconfirmed: **do not** put it in the lead story; either skip it or use clearly hedged wording (“Louka has not confirmed…”) only when Louka allows that framing.
 - **Photos / video:** use Louka’s own media, official embeds, or properly credited press — save new images to `images/` only when Louka provides them or rights are clear.
 - **Location:** au Québec / in Québec / en Québec only.
-- **Never reference past legal events.**
 - **Crypto:** no live price claims, no promises of profit; fee totals are **dated quotes from interviews**, not balances (see existing `$PEPPER` sidebar copy).
 
 ---

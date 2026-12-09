@@ -1,6 +1,6 @@
 # Pepper News
 
-**Pepper News** is a static, cable-news-style website about **Pepper the raccoon** and **Louka Berman** (Montréal; [X @MaggotX66](https://x.com/MaggotX66)). It tells the story in dramatic “breaking news” voice, links to real sources, and rallies support for Pepper and the refuge mission.
+**Pepper News** is a static, cable-news-style website about **Pepper the raccoon** and **Louka Berman** (in Québec; [X @MaggotX66](https://x.com/MaggotX66)). It tells the story in dramatic “breaking news” voice, links to real sources, and rallies support for Pepper and the refuge mission.
 
 - **English:** [https://thanoswon96-ai.github.io/Pepper-news](https://thanoswon96-ai.github.io/Pepper-news)
 - **Français (Québec):** [https://thanoswon96-ai.github.io/Pepper-news/fr/](https://thanoswon96-ai.github.io/Pepper-news/fr/)
@@ -56,7 +56,7 @@ pepper-news/
 
 1. **Support bar** (`support-bar`) — scrolling ticker messages + “Buy $10 of $PEPPER” button  
 2. **Network bar** (`network-bar`) — black strip of quick story links  
-3. **Site header** — logo, section links, EN/FR switcher, Montréal clock  
+3. **Site header** — logo, section links, EN/FR/ES switcher, Québec clock  
 4. **Section nav** (`nav-lower`) — headline-style links (DEVELOPING, JUST IN, etc.)  
 5. **Lead story** (`big-top` / `lead`) — main hero image, BREAKING line, title, dek  
 6. **Hot topics** — hashtag and topic chips  

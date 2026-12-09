@@ -82,7 +82,7 @@ French: `../images/newphoto.jpg`, French date style (e.g. `13 nov. 2026`), trans
   <div>
     <time datetime="2026-11-13">13 Nov 2026</time>
     <h3>HEADLINE</h3>
-    <p>Outlet name or context: what the article says, in your words. No conviction claims unless reported.</p>
+    <p>Outlet name or context: what the article says, in your words.</p>
   </div>
 </a>
 ```

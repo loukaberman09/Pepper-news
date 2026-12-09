@@ -1,7 +1,10 @@
-/* Renders Pepper News from stories.json (English + Québec French). */
+/* Renders Pepper News from stories.json (English, Québec French, Mexican Spanish). */
 (function () {
-  var lang = (document.documentElement.lang || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
-  var assetBase = lang === "fr" ? "../" : "";
+  var htmlLang = (document.documentElement.lang || "en").toLowerCase();
+  var lang = "en";
+  if (htmlLang.indexOf("fr") === 0) lang = "fr";
+  else if (htmlLang.indexOf("es") === 0) lang = "es";
+  var assetBase = lang === "en" ? "" : "../";
 
   function esc(value) {
     return String(value == null ? "" : value)
@@ -14,15 +17,107 @@
   function pick(obj, key) {
     if (!obj) return "";
     if (obj[lang] != null && typeof obj[lang] === "object" && key) return obj[lang][key] || "";
-    if (key && obj[key] != null && typeof obj[key] === "object") return obj[key][lang] || "";
+    if (key && obj[key] != null && typeof obj[key] === "object") {
+      if (obj[key][lang]) return obj[key][lang];
+      if (lang !== "es" && obj[key].en) return obj[key].en;
+      return "";
+    }
     if (obj[lang] != null && typeof obj[lang] === "string") return obj[lang];
+    if (lang === "es") return "";
     return obj[key] || "";
+  }
+
+  function str(item) {
+    if (!item) return "";
+    if (typeof item === "string") return item;
+    if (item[lang]) return item[lang];
+    if (lang !== "es" && item.en) return item.en;
+    return "";
   }
 
   function imgPath(src) {
     if (!src) return "";
     if (/^https?:/i.test(src) || src.indexOf("../") === 0) return src;
     return assetBase + src.replace(/^\//, "");
+  }
+
+  /* Intrinsic sizes after images were resized for the layout. */
+  var IMG_SIZE = {
+    "avatar.jpg": [800, 800],
+    "barely.jpg": [1204, 1600],
+    "beat.jpg": [1280, 1234],
+    "ctv.jpg": [1280, 576],
+    "donut.jpg": [1280, 1263],
+    "heading.jpg": [1280, 426],
+    "holder.jpg": [1091, 1600],
+    "narcity.jpg": [1200, 600],
+    "pantelis.jpg": [718, 500],
+    "photogenic.jpg": [1199, 1800],
+    "postcard.jpg": [361, 640],
+    "road.jpg": [1280, 888],
+    "stronger.jpg": [1280, 1700]
+  };
+
+  function mediaTag(src, alt, opts) {
+    opts = opts || {};
+    var file = String(src || "").split("/").pop();
+    var dim = IMG_SIZE[file] || [0, 0];
+    var jpg = imgPath(src);
+    var webp = jpg.replace(/\.jpe?g$/i, ".webp");
+    var cls = opts.imgClass ? ' class="' + esc(opts.imgClass) + '"' : "";
+    var wh = dim[0] ? ' width="' + dim[0] + '" height="' + dim[1] + '"' : "";
+    var priority = opts.eager ? ' fetchpriority="high"' : ' loading="lazy"';
+    var sources = "";
+    if (opts.eager && file === "road.jpg") {
+      var dir = jpg.slice(0, jpg.lastIndexOf("/") + 1);
+      sources =
+        '<source media="(max-width: 720px)" srcset="' + esc(dir + "road-m.webp") + '" type="image/webp">' +
+        '<source media="(max-width: 720px)" srcset="' + esc(dir + "road-m.jpg") + '" type="image/jpeg">';
+      wh = ' width="800" height="450"';
+    }
+    return "<picture>" +
+      sources +
+      '<source srcset="' + esc(webp) + '" type="image/webp">' +
+      "<img" + cls + ' src="' + esc(jpg) + '" alt="' + esc(alt || "") + '"' + wh + ' decoding="async"' + priority + ">" +
+      "</picture>";
+  }
+
+  /* canonicalBase in stories.json is the one live origin for these tags. */
+  function applySiteMeta(data) {
+    var origin = String((data && data.canonicalBase) || "https://pepper-news-nu.vercel.app").replace(/\/$/, "");
+    var path = lang === "fr" ? "/fr/" : lang === "es" ? "/es/" : "/";
+    var pageUrl = origin + path;
+    var image = origin + "/images/road.jpg";
+    function ensureLink(rel, href, hreflang) {
+      var sel = 'link[rel="' + rel + '"]';
+      if (hreflang) sel += '[hreflang="' + hreflang + '"]';
+      var el = document.head.querySelector(sel);
+      if (!el) {
+        el = document.createElement("link");
+        el.rel = rel;
+        if (hreflang) el.setAttribute("hreflang", hreflang);
+        document.head.appendChild(el);
+      }
+      el.href = href;
+    }
+    function ensureMeta(attr, key, content) {
+      var el = document.head.querySelector("meta[" + attr + '="' + key + '"]');
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute("content", content);
+    }
+    ensureLink("canonical", pageUrl);
+    ensureLink("alternate", origin + "/", "en");
+    ensureLink("alternate", origin + "/fr/", "fr");
+    ensureLink("alternate", origin + "/es/", "es");
+    ensureLink("alternate", origin + "/", "x-default");
+    ensureMeta("property", "og:url", pageUrl);
+    ensureMeta("property", "og:image", image);
+    ensureMeta("name", "twitter:card", "summary_large_image");
+    ensureMeta("name", "twitter:image", image);
   }
 
   function fill(id, html) {
@@ -180,9 +275,12 @@
   }
 
   function render(data) {
+    applySiteMeta(data);
     if (data.ticker) {
       fill("js-ticker", data.ticker.map(function (item) {
-        return '<span class="support-bar__msg">' + esc(item[lang] || "") + "</span>";
+        var msg = str(item);
+        if (!msg) return "";
+        return '<span class="support-bar__msg">' + esc(msg) + "</span>";
       }).join(""));
     }
 
@@ -190,31 +288,36 @@
       var btn = document.getElementById("js-buy");
       if (btn) {
         btn.href = data.buyButton.url;
-        btn.textContent = data.buyButton[lang] || data.buyButton.en;
+        var buyLabel = str(data.buyButton);
+        if (buyLabel) btn.textContent = buyLabel;
       }
     }
 
     if (data.network) {
       fill("js-network", data.network.map(function (item) {
+        var label = str(item);
+        if (!label) return "";
         var cls = item.current ? ' class="on"' : "";
-        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
       setupNetworkTicker();
     }
 
     if (data.sectionNav) {
       fill("js-section-nav", data.sectionNav.map(function (item) {
+        var label = str(item);
+        if (!label) return "";
         var cls = item.className ? ' class="' + esc(item.className) + '"' : "";
-        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
     }
 
-    if (data.lead) {
+    if (data.lead && !document.querySelector("#js-lead img[fetchpriority='high']")) {
       var lead = data.lead;
       fill("js-lead",
         '<article class="lead">' +
           '<a class="m" href="' + esc(lead.url) + '">' +
-            '<img src="' + esc(imgPath(lead.image)) + '" alt="' + esc(pick(lead, "imageAlt")) + '">' +
+            mediaTag(lead.image, pick(lead, "imageAlt"), { eager: true }) +
             '<p class="kicker"><span>' + esc(pick(lead, "kicker")) + "</span></p>" +
           "</a>" +
           '<div class="info">' +
@@ -228,23 +331,28 @@
 
     if (data.hotTopics) {
       fill("js-hot-links", data.hotTopics.map(function (item) {
-        return '<a href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        var label = str(item);
+        if (!label) return "";
+        return '<a href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
     }
 
     if (data.watch) {
       fill("js-watch", data.watch.map(function (item) {
-        var imgClass = item.imageClass ? ' class="' + esc(item.imageClass) + '"' : "";
+        var headline = pick(item, "headline");
+        if (!headline) return "";
         var related = (item.related || []).map(function (rel) {
-          return "<li><a href=\"" + esc(rel.url) + "\">" + esc(rel[lang] || "") + "</a></li>";
+          var label = str(rel);
+          if (!label) return "";
+          return "<li><a href=\"" + esc(rel.url) + "\">" + esc(label) + "</a></li>";
         }).join("");
         return "<article>" +
           '<a class="m" href="' + esc(item.url) + '">' +
-            "<img" + imgClass + ' src="' + esc(imgPath(item.image)) + '" alt="' + esc(pick(item, "imageAlt")) + '">' +
+            mediaTag(item.image, pick(item, "imageAlt"), { imgClass: item.imageClass }) +
             '<p class="kicker"><span>' + esc(pick(item, "kicker")) + "</span></p>" +
           "</a>" +
-          "<h3><a href=\"" + esc(item.url) + "\">" + esc(pick(item, "headline")) + "</a></h3>" +
-          '<ul class="related">' + related + "</ul>" +
+          "<h3><a href=\"" + esc(item.url) + "\">" + esc(headline) + "</a></h3>" +
+          (related ? '<ul class="related">' + related + "</ul>" : "") +
         "</article>";
       }).join(""));
     }
@@ -255,7 +363,7 @@
       if (posterEl) {
         posterEl.innerHTML =
           '<a class="m banner" href="' + esc(poster.url) + '">' +
-            '<img src="' + esc(imgPath(poster.image)) + '" alt="' + esc(pick(poster, "imageAlt")) + '">' +
+            mediaTag(poster.image, pick(poster, "imageAlt")) +
           "</a>" +
           '<h3 id="poster-title"><a href="' + esc(poster.url) + '">' + esc(pick(poster, "headline")) + "</a></h3>" +
           "<p>" + esc(pick(poster, "credit")) + "</p>";
@@ -264,10 +372,11 @@
 
     if (data.stories) {
       fill("js-river", sortStoriesNewestFirst(data.stories).map(function (item) {
-        var loc = item[lang] || item.en || {};
+        var loc = item[lang] || (lang === "es" ? null : (item.en || null));
+        if (!loc || !loc.headline) return "";
         var hasImage = !!item.image;
         var img = hasImage
-          ? '<img src="' + esc(imgPath(item.image)) + '" alt="' + esc(loc.imageAlt || "") + '">'
+          ? mediaTag(item.image, loc.imageAlt || "")
           : "";
         var cls = hasImage ? "row" : "row plain";
         return '<a class="' + cls + '" href="' + esc(item.url) + '">' +
@@ -275,7 +384,7 @@
           "<div>" +
             '<time datetime="' + esc(item.datetime || "") + '">' + esc(loc.dateLabel || "") + "</time>" +
             "<h3>" + esc(loc.headline || "") + "</h3>" +
-            "<p>" + esc(loc.blurb || "") + "</p>" +
+            (loc.blurb ? "<p>" + esc(loc.blurb) + "</p>" : "") +
           "</div>" +
         "</a>";
       }).join(""));
@@ -283,7 +392,8 @@
 
     if (data.latest) {
       fill("js-latest", data.latest.map(function (item) {
-        var loc = item[lang] || item.en || {};
+        var loc = item[lang] || (lang === "es" ? null : (item.en || null));
+        if (!loc || !loc.label) return "";
         return "<li><a href=\"" + esc(item.url) + "\"><time>" + esc(loc.dateLabel || "") + "</time>" + esc(loc.label || "") + "</a></li>";
       }).join(""));
     }

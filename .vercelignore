@@ -1,0 +1,10 @@
+# Files that stay in the repository but are not uploaded or served by Vercel.
+README.md
+AGENTS.md
+HOW-TO-ADD-A-STORY.md
+docs
+tools
+.github
+.gitignore
+.htmlvalidate.json
+_config.yml

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Page introuvable — Pepper News</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#143524">
+  <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: Fraunces; font-weight: 100 900; font-display: swap; src: url(/fonts/fraunces-latin.woff2) format("woff2"); }
+    @font-face { font-family: Nunito; font-weight: 200 1000; font-display: swap; src: url(/fonts/nunito-latin.woff2) format("woff2"); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #0a1f14; color: #e8f5dc; font: 16px/1.5 Nunito, system-ui, sans-serif; }
+    main { max-width: 560px; text-align: center; }
+    h1 { margin: 0 0 8px; font: 800 clamp(34px, 8vw, 52px)/1.1 Fraunces, Georgia, serif; color: #f5d78a; }
+    p { margin: 0 0 16px; color: rgba(232, 245, 220, 0.82); }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+    a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; font-weight: 800; text-decoration: none; background: #e8b84a; color: #1f1500; }
+    a + a { background: transparent; color: #f5d78a; border: 2px solid #e8b84a; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Page not found</h1>
+    <p>That page is not on Pepper News. Head back to the front page.</p>
+    <h2 lang="fr" style="margin:24px 0 8px;font:800 24px/1.2 Fraunces,Georgia,serif;color:#f5d78a">Page introuvable</h2>
+    <p lang="fr">Cette page n’existe pas sur Pepper News. Retournez à la une.</p>
+    <div class="btns">
+      <a href="https://pepper-news-nu.vercel.app/">Pepper News</a>
+      <a href="https://pepper-news-nu.vercel.app/fr/" hreflang="fr" lang="fr">Pepper News en français</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /AGENTS.md
+Disallow: /HOW-TO-ADD-A-STORY.md
+Disallow: /README.md
+Disallow: /docs/
+Disallow: /tools/
+
+Sitemap: https://pepper-news-nu.vercel.app/sitemap.xml

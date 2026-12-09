@@ -45,6 +45,8 @@ See **[docs/sources.md](./docs/sources.md)** for starting links and search terms
 
 ## 4. Site map — where to edit what
 
+> **Prerendered page.** Most sections below are generated from `stories.json` by `tools/prerender.js` and written into `index.html` and `fr/index.html`. Edit `stories.json`, then run `node tools/prerender.js`; do not hand-edit generated sections or the block between the `prerender:head` markers. Only the parts that are not in `stories.json` (the mission, Help, `$PEPPER` box, footer, header labels) are edited in the HTML files.
+
 All paths below refer to **`index.html`** unless noted. French equivalents live in **`fr/index.html`** (image paths: `../images/...`, stylesheet: `../styles.css`).
 
 ### 4.1 `<head>` — SEO and social
@@ -133,7 +135,7 @@ Every content change in `index.html` requires a matching update in `fr/index.htm
 
 - Same URLs and `datetime` values
 - Translated visible text (headlines, dek, tickers, buttons, alt text, footer)
-- Image paths: EN `images/foo.jpg` → FR `../images/foo.jpg`
+- Image paths: EN `images/foo.webp` → FR `../images/foo.webp` (photos are WebP only)
 
 Read both files side by side before opening a PR.
 
@@ -188,6 +190,8 @@ Read both files side by side before opening a PR.
 - [ ] No invented quotes, amounts, or dates
 - [ ] No contract/buy-link changes (unless Louka approved in writing)
 - [ ] No `styles.css` changes (unless requested)
+- [ ] `node tools/prerender.js` run, and `node tools/prerender.js --check` passes
+- [ ] New photos have WebP copies (`python3 tools/optimize-images.py`)
 - [ ] Live Pages URL checked (EN + `/fr/`)
 
 ---

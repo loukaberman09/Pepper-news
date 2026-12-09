@@ -1,0 +1,51 @@
+name: Check site
+
+# Runs on every pull request and on every push to main. It never deploys anything.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: HTML, prerender and internal links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Fails if index.html, fr/index.html or sitemap.xml no longer match stories.json.
+      # Fix: run `node tools/prerender.js` and commit the result.
+      - name: Prerender is in sync with stories.json
+        run: node tools/prerender.js --check
+
+      - name: JSON and XML files are well formed
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('stories.json','utf8')); JSON.parse(require('fs').readFileSync('vercel.json','utf8')); console.log('JSON OK')"
+          python3 -c "import xml.dom.minidom as m; m.parse('sitemap.xml'); print('sitemap.xml OK')"
+
+      - name: HTML validation
+        run: npx --yes html-validate@9 index.html fr/index.html 404.html
+
+      - name: Internal links, anchors and images
+        run: node tools/check-links.js
+
+  external-links:
+    name: External links (warnings only)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # News sites and social networks often refuse scripts (403/429). Those are warnings. A 404 or a dead host fails this job.
+      - name: External links
+        run: node tools/check-links.js --external

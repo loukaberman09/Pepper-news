@@ -1,0 +1,14 @@
+# GitHub Pages only (it runs Jekyll on repositories that have no .nojekyll file).
+# Vercel ignores this file.
+# These files are for people working on the repo, not for visitors, so they are left out of the published site.
+exclude:
+  - README.md
+  - AGENTS.md
+  - HOW-TO-ADD-A-STORY.md
+  - docs/
+  - tools/
+  - .github/
+  - .gitignore
+  - .htmlvalidate.json
+  - .vercelignore
+  - vercel.json

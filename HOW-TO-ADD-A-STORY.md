@@ -19,7 +19,9 @@ Do not invent quotes, dates, dollar amounts, or court outcomes.
    - English: [https://thanoswon96-ai.github.io/Pepper-news/](https://thanoswon96-ai.github.io/Pepper-news/)
    - Français: [https://thanoswon96-ai.github.io/Pepper-news/fr/](https://thanoswon96-ai.github.io/Pepper-news/fr/)
 
-GitHub Pages updates automatically after you save. You do not need to upload anything to Cloudflare for the news site itself.
+GitHub Pages and Vercel update automatically after you save. Visitors see the new story right away, because the page redraws itself from `stories.json`.
+
+**One more step so search engines and link previews see it too:** run `node tools/prerender.js` (see the README) and commit the changed `index.html`, `fr/index.html` and `sitemap.xml`. The **Check site** workflow turns red if this step is missing. A coding agent can do it for you.
 
 ---
 
@@ -31,7 +33,7 @@ At the top of the `"stories"` list, just after `"stories": [`, paste a new block
 {
   "url": "https://example.com/the-source-link",
   "datetime": "2026-11-25",
-  "image": "images/your-photo.jpg",
+  "image": "images/your-photo.webp",
   "en": {
     "dateLabel": "25 Nov 2026",
     "headline": "SHORT HEADLINE IN ALL CAPS",
@@ -50,7 +52,7 @@ At the top of the `"stories"` list, just after `"stories": [`, paste a new block
 - Put this **above** the older stories. Newest first.
 - `url` is the source people go to when they tap the row (an X post or a news article).
 - If you do not have a photo, delete the `"image"` line and the two `"imageAlt"` lines.
-- If you add a photo, upload it to the `images/` folder first, then use `images/your-photo.jpg` in the entry.
+- If you add a photo, keep the photo outside the repo, run `python3 tools/optimize-images.py path/to/your-photo.jpg`, then use `images/your-photo.webp` in the entry. The script writes the WebP copies into `images/`; the JPG itself is not committed (see the README).
 
 Also add a short line at the **top** of the `"latest"` list (the sidebar):
 

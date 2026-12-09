@@ -1,0 +1,21 @@
+# macOS / Windows / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Node (the tools in tools/ need no packages, but npx and npm can leave these behind)
+node_modules/
+npm-debug.log*
+
+# Local secrets and deploy settings
+.env
+.env.*
+.vercel/
+
+# Scratch files
+*.log
+*.tmp

@@ -41,7 +41,7 @@ Replace the contents of `<article class="lead">` (or update text/links/image whi
 ```html
 <article class="lead">
   <a class="m" href="SOURCE_URL">
-    <img src="images/road.jpg" alt="Describe the photo honestly.">
+    <img src="images/road.webp" alt="Describe the photo honestly.">
     <p class="kicker"><span>ON THE RUN</span></p>
   </a>
   <div class="info">
@@ -52,7 +52,7 @@ Replace the contents of `<article class="lead">` (or update text/links/image whi
 </article>
 ```
 
-French: same structure; `src="../images/road.jpg"`; translate kicker (e.g. `EN CAVALE`), eyebrow (`DERNIÈRE HEURE`), title, dek.
+French: same structure; `src="../images/road.webp"`; translate kicker (e.g. `EN CAVALE`), eyebrow (`DERNIÈRE HEURE`), title, dek.
 
 Also update `<title>`, meta description, and `og:title` / `og:description` in `<head>` when the lead changes materially.
 
@@ -62,7 +62,7 @@ Also update `<title>`, meta description, and `og:title` / `og:description` in `<
 
 ```html
 <a class="row" href="SOURCE_URL">
-  <img src="images/newphoto.jpg" alt="">
+  <img src="images/newphoto.webp" alt="">
   <div>
     <time datetime="2026-11-13">13 Nov 2026</time>
     <h3>SHORT HEADLINE</h3>
@@ -71,7 +71,7 @@ Also update `<title>`, meta description, and `og:title` / `og:description` in `<
 </a>
 ```
 
-French: `../images/newphoto.jpg`, French date style (e.g. `13 nov. 2026`), translated `h3` and `p`.
+French: `../images/newphoto.webp`, French date style (e.g. `13 nov. 2026`), translated `h3` and `p`.
 
 ---
 
@@ -94,7 +94,7 @@ French: `../images/newphoto.jpg`, French date style (e.g. `13 nov. 2026`), trans
 ```html
 <article>
   <a class="m" href="EPISODE_URL">
-    <img src="images/beat.jpg" alt="Describe scene.">
+    <img src="images/beat.webp" alt="Describe scene.">
     <p class="kicker"><span>THE BEAT</span></p>
   </a>
   <h3><a href="EPISODE_URL">ALL-CAPS CARD TITLE</a></h3>

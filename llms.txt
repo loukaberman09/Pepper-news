@@ -1,0 +1,22 @@
+# Pepper News
+
+> Pepper News is a bilingual (English and Québec French) meme page, written in a "breaking news" voice, about Pepper the raccoon, Louka Berman and the plan for a refuge. It links to the original sources for every story. It is not a news network, not financial advice and not a charity.
+
+## Pages
+
+- [Pepper News (English)](https://pepper-news-nu.vercel.app/): the lead story, the story timeline, videos and podcasts, the $PEPPER coin box and press links.
+- [Pepper News (français)](https://pepper-news-nu.vercel.app/fr/): la même page en français québécois.
+
+## Data
+
+- [stories.json](https://pepper-news-nu.vercel.app/stories.json): every story, in English and French, with its date and source link.
+- [Sitemap](https://pepper-news-nu.vercel.app/sitemap.xml)
+
+## Related
+
+- [Official site: peppertheraccooncto.com](https://peppertheraccooncto.com): the community website for Pepper and $PEPPER.
+- [X: Louka Berman (@MaggotX66)](https://x.com/MaggotX66)
+- [X: @pepper_coon](https://x.com/pepper_coon)
+- [TikTok: @peppertheraccoon](https://www.tiktok.com/@peppertheraccoon)
+- [Instagram: @pepperanddeadpool](https://www.instagram.com/pepperanddeadpool)
+- [YouTube: Pepper The Raccoon](https://www.youtube.com/@PepperTheRaccoon)

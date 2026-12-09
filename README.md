@@ -1,153 +1,136 @@
 # Pepper News
 
-**Pepper News** is a static, cable-news-style website about **Pepper the raccoon** and **Louka Berman** (Montréal; [X @MaggotX66](https://x.com/MaggotX66)). It tells the story in dramatic “breaking news” voice, links to real sources, and rallies support for Pepper and the refuge mission.
+**Pepper News** is a bilingual (English and Québec French) static website: a "breaking news" style page about Pepper the raccoon, with links to the original sources for every story. It is a fan and story page. It is not a news network, not financial advice and not a charity.
 
-- **English:** [https://thanoswon96-ai.github.io/Pepper-news](https://thanoswon96-ai.github.io/Pepper-news)
-- **Français (Québec):** [https://thanoswon96-ai.github.io/Pepper-news/fr/](https://thanoswon96-ai.github.io/Pepper-news/fr/)
+| | English | Français |
+|---|---|---|
+| Production (Vercel) | <https://pepper-news-nu.vercel.app/> | <https://pepper-news-nu.vercel.app/fr/> |
+| GitHub Pages copy | <https://thanoswon96-ai.github.io/Pepper-news/> | <https://thanoswon96-ai.github.io/Pepper-news/fr/> |
 
-There is no database, no CMS, and no build step. The site is plain **HTML + CSS** plus images in the `images/` folder.
+Official site: <https://peppertheraccooncto.com>
 
----
-
-## Who this repo is for
-
-This is the official community copy of Pepper News, in the **thanoswon96-ai** GitHub account. You can update it yourself. AbsNBDY’s original demo at pepper-news.vercel.app is separate and is not changed from here.
-
-- **Miguel / the $PEPPER community site** — add stories in **[stories.json](./stories.json)**. A short guide is in **[HOW-TO-ADD-A-STORY.md](./HOW-TO-ADD-A-STORY.md)**.
-- **Grok Bot (or any coding agent)** — follow **[AGENTS.md](./AGENTS.md)** for sources and verification rules. Edit `stories.json`, keep English and Québec French in the same entry, and do not invent facts.
+There is no database, no CMS and no build service. It is plain HTML, CSS and a little JavaScript, plus one small Node script (`tools/prerender.js`) that you run by hand.
 
 ---
 
-## How deploys work (GitHub Pages)
-
-This copy is meant to be hosted with **GitHub Pages** from the `main` branch (folder: `/`, the root of the repo). After Pages is turned on once, every save to `main` goes live automatically, usually within a minute or two.
-
-| Action | What happens |
-|--------|----------------|
-| Edit and commit `stories.json` on `main` | The live news site updates by itself |
-| English | https://thanoswon96-ai.github.io/Pepper-news/ |
-| Français | https://thanoswon96-ai.github.io/Pepper-news/fr/ |
-
-The community website [peppertheraccooncto.com](https://peppertheraccooncto.com) has a Pepper News button that should point at this copy, not at the old Vercel demo.
-
----
-
-## File map
-
-```
-pepper-news/
-├── stories.json        ← **Edit this to add or change a story** (EN + FR in one entry)
-├── stories.js          ← Reads stories.json and draws the page (do not edit unless fixing a bug)
-├── HOW-TO-ADD-A-STORY.md
-├── index.html          ← English page shell
-├── fr/
-│   └── index.html      ← French page shell
-├── styles.css          ← Visual design (avoid big changes unless asked)
-├── favicon.svg
-├── images/
-├── README.md
-├── AGENTS.md
-└── docs/
-    ├── news-item-template.md
-    └── sources.md
-```
-
-### What lives inside each HTML file (top to bottom)
-
-1. **Support bar** (`support-bar`) — scrolling ticker messages + “Buy $10 of $PEPPER” button  
-2. **Network bar** (`network-bar`) — black strip of quick story links  
-3. **Site header** — logo, section links, EN/FR switcher, Montréal clock  
-4. **Section nav** (`nav-lower`) — headline-style links (DEVELOPING, JUST IN, etc.)  
-5. **Lead story** (`big-top` / `lead`) — main hero image, BREAKING line, title, dek  
-6. **Hot topics** — hashtag and topic chips  
-7. **Watch** — grid of video/podcast cards (`thumbs`)  
-8. **Poster** — featured art block  
-9. **The story** (`river`) — chronological story rows (newest near the top)  
-10. **The mission** — refuge / GoFundMe block  
-11. **Sidebar** — Latest list, Help Pepper, $PEPPER coin box, press wire list  
-12. **Footer** — disclaimer and links  
-
-French (`fr/index.html`) uses the **same structure** and CSS; only text and some link choices differ.
-
----
-
-## Editing by hand on GitHub
-
-You do not need a code editor. Follow **[HOW-TO-ADD-A-STORY.md](./HOW-TO-ADD-A-STORY.md)**.
-
-The usual path is: open `stories.json` → pencil icon → add one entry with `"en"` and `"fr"` fields → commit to `main` → check the live Pages links.
-
-**Rule:** every new story needs English and natural Québec French in the same entry (not a word-for-word machine translation).
-
-### Quick examples of what to edit
-
-| You want to change… | Where in `index.html` |
-|---------------------|------------------------|
-| Ticker lines at the very top | `<span class="support-bar__msg">…</span>` inside `support-bar__ticker` |
-| Buy button text or link | `support-bar__btn` (only change the Pump.fun URL if Louka says so) |
-| Top black network links | Inside `<nav class="network">` |
-| Scrolling headline strip under the blue bar | Inside `<nav class="section-nav">` |
-| Main BREAKING headline | `lead` section: `h1`, `dek`, image `src` / `alt` |
-| New story in the timeline | Add a `<a class="row">…</a>` at the **top** of `<div class="river">` |
-| Sidebar “Latest” | `<ol class="side-list">` under “Latest” |
-| Watch grid item | `<article>` blocks inside `<div class="thumbs">` |
-
-Templates with real markup: **[docs/news-item-template.md](./docs/news-item-template.md)**.
-
----
-
-## Adding images
-
-1. Save the image file (JPG or PNG) into **`images/`** with a short name (e.g. `sanctuary-nov12.jpg`).  
-2. Prefer **Louka’s own photos** or media you have permission to use.  
-3. In **English** HTML: `src="images/yourfile.jpg"`  
-4. In **French** HTML: `src="../images/yourfile.jpg"`  
-5. Always set a helpful **`alt="..."`** description for accessibility.
-
-Commit the image file and both HTML files in the same pull request.
-
----
-
-## Keeping English and French in sync
-
-| English (`index.html`) | French (`fr/index.html`) |
-|------------------------|---------------------------|
-| `images/photo.jpg` | `../images/photo.jpg` |
-| `href="./"` for EN | `href="../"` for EN link in FR page |
-| `href="fr/"` for FR | `href="./"` for FR |
-| `styles.css` | `../styles.css` |
-
-When you add a story, add **both** languages in the same `stories.json` entry: same link URLs, same `datetime`, translated headlines and blurbs.
-
----
-
-## Preview locally
-
-**Option A — simplest:** double-click `index.html`. The bundled stories still show. To preview a change to `stories.json`, use option B (a local server), or just commit and check the live GitHub Pages link.
-
-**Option B — recommended:**
+## Quick start
 
 ```bash
-cd pepper-news
-npx serve
+git clone https://github.com/thanoswon96-ai/Pepper-news.git
+cd Pepper-news
+npx serve .            # or: python3 -m http.server 8000
 ```
 
-Open the URL it prints (usually `http://localhost:3000`). For French, open `/fr/`.
+Open the address it prints. French is at `/fr/`.
 
 ---
 
-## Connect your Grok Bot
+## Editing stories (`stories.json`)
 
-1. In Grok Bot, **connect GitHub** and grant access to this repository (`thanoswon96-ai/pepper-news`).  
-2. Point the agent at **`pepper-news`** and tell it: **“Follow AGENTS.md and HOW-TO-ADD-A-STORY.md. Edit stories.json only for news.”**  
-3. Pass **news, photos, and confirmations** to the agent.  
-4. The agent should edit `stories.json` (English and French in the same entry), list source links, and **not invent facts**.  
-5. Check [https://thanoswon96-ai.github.io/Pepper-news/](https://thanoswon96-ai.github.io/Pepper-news/) and [the French page](https://thanoswon96-ai.github.io/Pepper-news/fr/).
+`stories.json` is the single source of truth: the lead story, the timeline, watch cards, the "Latest" and "From the wires" lists, the tickers and the buy button. Every entry has an English and a French version. Step-by-step help is in **[HOW-TO-ADD-A-STORY.md](./HOW-TO-ADD-A-STORY.md)**; the editorial rules are in **[AGENTS.md](./AGENTS.md)**.
 
-Full rules, source priority, and checklists: **[AGENTS.md](./AGENTS.md)**.
+After you change `stories.json`, run the prerender (next section) and commit the result along with it.
+
+## Prerender: `node tools/prerender.js`
+
+The page is **prerendered**: the stories are written straight into `index.html` and `fr/index.html`, so search engines, social previews and visitors without JavaScript see every story. This is why the site stays fast and crawlable without a build step on the host.
+
+```bash
+node tools/prerender.js          # rewrite index.html, fr/index.html and sitemap.xml from stories.json
+node tools/prerender.js --check  # change nothing; exit 1 if they are out of date (this is what CI runs)
+```
+
+It needs Node 18 or newer and no packages. It writes:
+
+- every section that comes from `stories.json` (tickers, nav, lead, hot topics, watch cards, poster, timeline, latest, press, buy button);
+- between the `prerender:head` markers in each page: canonical, `hreflang`, Open Graph and Twitter image tags, JSON-LD (`WebSite`, `Organization`, `WebPage` and an `ItemList` of `NewsArticle`), the preload for the top photo, a hash of `stories.json`, and the image manifest;
+- `sitemap.xml`.
+
+Do not edit those generated blocks by hand. The production address comes from `canonicalBase` in `stories.json`; change it there when a custom domain is added, then rerun the script and update `Sitemap:` in `robots.txt` and the URLs in `llms.txt`.
+
+**What if someone edits `stories.json` and forgets to run it?** The page still works. The browser compares a hash of the live `stories.json` with the hash stored in the page; if they differ it redraws the sections from the fresh file (the old behaviour). If they match it does nothing, so there is no flash and no duplicate content. Search engines only see the new stories after the prerender is run and committed, and the **Check site** workflow fails until then.
+
+## Images
+
+The site serves **WebP only**. `stories.json` points at `images/<name>.webp` (for example `images/road.webp`). Next to it are smaller copies, `images/<name>-480.webp` and `images/<name>-800.webp`, which the prerender adds as `srcset`, together with `sizes`, `width` and `height`, so the page stays small and does not jump while loading. The original JPG or PNG files are not in the repo any more (they are still in the git history).
+
+**Adding a new photo**
+
+1. Keep the photo (JPG or PNG) in a folder outside the repo, for example `~/pepper-photos/new-photo.jpg`.
+2. Run:
+   ```bash
+   pip install pillow            # one time
+   python3 tools/optimize-images.py ~/pepper-photos/new-photo.jpg
+   ```
+   This writes `images/new-photo.webp` (max 1200 px wide), `images/new-photo-480.webp` and `images/new-photo-800.webp`.
+3. In `stories.json` use `"image": "images/new-photo.webp"` and write an `imageAlt` in English and French that describes what is visible.
+4. Run `node tools/prerender.js` and commit `stories.json`, the new WebP files and the regenerated pages. Do not commit the JPG.
+
+The share image used for link previews is `images/og-image.jpg` (1200 × 630). It is not a story photo.
+
+## Folder map
+
+```
+.
+├── index.html, fr/index.html   the two pages (English and Québec French); generated parts are marked
+├── stories.json                all stories and links, in both languages (edit this)
+├── stories.js                  renders stories.json; used by the browser and by tools/prerender.js
+├── styles.css                  the design (shares its look with peppertheraccooncto.com)
+├── fonts/                      self-hosted Fraunces, Nunito and Oswald (woff2)
+├── images/                     WebP photos (full size plus 480 and 800 px), logo and share image
+├── 404.html                    not-found page (Vercel and GitHub Pages both serve it)
+├── robots.txt, sitemap.xml, llms.txt
+├── vercel.json                 security and cache headers for Vercel
+├── favicon.ico, favicon-64.png, apple-touch-icon.png
+├── tools/
+│   ├── prerender.js            stories.json → HTML, JSON-LD and sitemap
+│   ├── check-links.js          link, anchor and image check
+│   └── optimize-images.py      turns a new photo into the WebP copies
+├── .github/workflows/check.yml checks on every pull request
+├── docs/                       markup templates and the source list
+├── AGENTS.md, HOW-TO-ADD-A-STORY.md
+├── .vercelignore               keeps repo-only files out of the Vercel deploy
+└── _config.yml                 keeps repo-only files out of the GitHub Pages site
+```
+
+Paths in the pages are relative (`images/…`, `../images/…` on the French page), so the site works at the Vercel root and under `/Pepper-news/` on GitHub Pages.
 
 ---
 
-## Disclaimer (same spirit as the site footer)
+## Deploys
 
-Pepper News is a fan/story site, not a real TV network. It is **not financial advice** and **not a charity**. The refuge is still a plan. When in doubt, ask Louka before publishing.
+It is a static site with nothing to build. Whatever is committed is what is served, minus the repo-only files listed below.
+
+**Repo-only files** are `README.md`, `AGENTS.md`, `HOW-TO-ADD-A-STORY.md`, `docs/`, `tools/`, `.github/`, `.gitignore`, `.htmlvalidate.json`, `.vercelignore`, `_config.yml` and `vercel.json`. They stay in the repository but are not published:
+
+- **Vercel** uses `.vercelignore` (same syntax as `.gitignore`). Files listed there are not uploaded, so they are not served. This works for a static deploy with no build step.
+- **GitHub Pages** (deploy from branch `main`, folder `/`) has no ignore file of its own, and a `.nojekyll` file would switch its Jekyll step off. There is no `.nojekyll` here, so Pages runs Jekyll, and Jekyll leaves out the paths in the `exclude:` list of `_config.yml`. None of the site files uses Jekyll syntax (`{{` or `{%`), so the pages are copied unchanged.
+
+`robots.txt` still disallows those paths as a second line of defence. After a deploy, check that a repo-only file such as `/AGENTS.md` returns 404.
+
+**Vercel** (production, `pepper-news-nu.vercel.app`): connect the repository, framework preset **Other**, no build command, output directory `.` (the repository root). Every push to the production branch goes live. `vercel.json` adds the security headers and long cache times for `fonts/` and `images/`. HTML and `stories.json` are always revalidated, so a new story shows up right after a deploy.
+
+**GitHub Pages**: Settings → Pages → deploy from branch `main`, folder `/ (root)`. The pages declare the Vercel address as canonical, so search engines treat the GitHub Pages copy as a duplicate and index the Vercel one. `vercel.json` is ignored there (GitHub Pages has no custom headers).
+
+## Checks (`.github/workflows/check.yml`)
+
+On every pull request and push to `main`, GitHub Actions runs the commands below (you can run the same ones locally). Nothing is deployed by the workflow.
+
+| Step | Command |
+|---|---|
+| Prerender in sync | `node tools/prerender.js --check` |
+| JSON and sitemap well formed | `node -e "JSON.parse(require('fs').readFileSync('stories.json','utf8'))"` |
+| HTML validation | `npx html-validate@9 index.html fr/index.html 404.html` |
+| Internal links, anchors, images | `node tools/check-links.js` |
+| External links (warnings only) | `node tools/check-links.js --external` |
+
+Some sites (DexScreener, news sites, social networks) answer scripts with 403 even when the page is fine, so those are reported as warnings.
+
+---
+
+## Notes for editors and coding agents
+
+- Keep English and French in the same `stories.json` entry. Do not invent facts, quotes, amounts or dates.
+- Do not change the `$PEPPER` contract address or the buy link without Louka's written OK.
+- Keep the visual design as it is unless a change is asked for.
+- Run `node tools/prerender.js` before committing any change to `stories.json`, an image or the head of a page.

@@ -1,5 +1,5 @@
 {
-  "canonicalBase": "https://thanoswon96-ai.github.io/Pepper-news",
+  "canonicalBase": "https://pepper-news-nu.vercel.app",
   "meta": {
     "en": {
       "title": "Pepper News — Still on the Run",
@@ -131,7 +131,7 @@
   ],
   "lead": {
     "url": "https://x.com/MaggotX66/status/2119934027876405388",
-    "image": "images/road.jpg",
+    "image": "images/road.webp",
     "imageAlt": {
       "en": "Pepper the raccoon, arms out, on Louka Berman’s lap during the sanctuary road trip.",
       "fr": "Pepper, le raton laveur, les bras ouverts, sur les genoux de Louka Berman pendant la route du refuge."
@@ -188,7 +188,7 @@
   "watch": [
     {
       "url": "https://www.thebeat925.ca/audio/813011/viral-montreal-raccoon-pepper-visits-the-beat-breakfast-club",
-      "image": "images/beat.jpg",
+      "image": "images/beat.webp",
       "imageAlt": {
         "en": "Louka Berman and Pepper in The Beat 92.5 studio.",
         "fr": "Louka Berman et Pepper dans le studio de The Beat 92.5."
@@ -212,7 +212,7 @@
     },
     {
       "url": "https://podcasts.apple.com/ca/podcast/pet-raccoon-fugitive-trump-drama-montreal-chaos/id903900287?i=1000799462701",
-      "image": "images/pantelis.jpg",
+      "image": "images/pantelis.webp",
       "imageAlt": {
         "en": "Pepper on the Pantelis Podcast microphone, held up to the host.",
         "fr": "Pepper au micro du balado Pantelis, tenu vers l’animateur."
@@ -235,7 +235,7 @@
     },
     {
       "url": "https://x.com/MaggotX66/status/2118042885199433980",
-      "image": "images/barely.jpg",
+      "image": "images/barely.webp",
       "imageAlt": {
         "en": "Pepper on Louka Berman’s lap during the Barely Edited podcast.",
         "fr": "Pepper sur les genoux de Louka Berman pendant le balado Barely Edited."
@@ -259,7 +259,7 @@
     },
     {
       "url": "https://www.youtube.com/watch?v=VGWRIcxWneM",
-      "image": "images/ctv.jpg",
+      "image": "images/ctv.webp",
       "imageAlt": {
         "en": "Louka Berman holding Pepper during a CTV interview by a wooden fence.",
         "fr": "Louka Berman tient Pepper pendant une entrevue de CTV, près d’une clôture de bois."
@@ -282,7 +282,7 @@
     },
     {
       "url": "https://x.com/MaggotX66/status/2117369823193649214",
-      "image": "images/donut.jpg",
+      "image": "images/donut.webp",
       "imageAlt": {
         "en": "Close-up of Pepper eating a piece of donut.",
         "fr": "Gros plan de Pepper qui mange un morceau de beigne."
@@ -306,7 +306,7 @@
     },
     {
       "url": "#",
-      "image": "images/holder.jpg",
+      "image": "images/holder.webp",
       "imageAlt": {
         "en": "Two people in raccoon onesies holding Pepper in front of an orange wall.",
         "fr": "Deux personnes en costume de raton laveur tiennent Pepper devant un mur orange."
@@ -331,7 +331,7 @@
   ],
   "poster": {
     "url": "https://x.com/MaggotX66/status/2117172145344180280",
-    "image": "images/heading.jpg",
+    "image": "images/heading.webp",
     "imageAlt": {
       "en": "A poster Louka shared: a man and a raccoon over a Montréal skyline, with the words $PEPPER.",
       "fr": "Une affiche partagée par Louka : un homme et un raton laveur au-dessus du ciel de Montréal, avec les mots $PEPPER."
@@ -349,7 +349,7 @@
     {
       "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
       "datetime": "2026-12-05",
-      "image": "images/narcity.jpg",
+      "image": "images/narcity.webp",
       "en": {
         "dateLabel": "5 Dec 2026",
         "headline": "LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
@@ -366,7 +366,7 @@
     {
       "url": "https://x.com/MaggotX66/status/2128873730751234113",
       "datetime": "2026-12-04",
-      "image": "images/photogenic.jpg",
+      "image": "images/photogenic.webp",
       "en": {
         "dateLabel": "4 Dec 2026",
         "headline": "LOUKA ANNOUNCES THE SANCTUARY BUSINESS PLAN",
@@ -383,7 +383,7 @@
     {
       "url": "https://x.com/MaggotX66/status/2127522214274629878",
       "datetime": "2026-11-30",
-      "image": "images/postcard.jpg",
+      "image": "images/postcard.webp",
       "en": {
         "dateLabel": "30 Nov 2026",
         "headline": "HAND-PAINTED POSTCARDS OF PEPPER ON A BIXI",
@@ -412,7 +412,7 @@
         "blurb": "Louka a publié une photo de Pepper et écrit que Pepper est de retour, plus fort que jamais.",
         "imageAlt": "Pepper, le raton laveur, appuyé contre la poitrine de Louka Berman, sur une chemise à carreaux rouge et noir."
       },
-      "image": "images/stronger.jpg"
+      "image": "images/stronger.webp"
     },
     {
       "url": "https://x.com/MaggotX66/status/2124193448672608423",
@@ -463,15 +463,15 @@
         "dateLabel": "9 Nov 2026",
         "headline": "SANCTUARY SITE TWO, AND IT FEELS RIGHT",
         "blurb": "He posted that the look at sanctuary option two felt like the one.",
-        "imageAlt": ""
+        "imageAlt": "A raccoon with its front paws stretched out to both sides and its mouth slightly open, facing the camera, on a person's lap. A pink-and-white patterned cloth and green fabric are in the background."
       },
       "fr": {
         "dateLabel": "9 nov. 2026",
         "headline": "DEUXIÈME SITE DE REFUGE, ET ÇA LUI SEMBLE BON",
         "blurb": "Il a écrit que la visite de la deuxième option de refuge lui semblait être la bonne.",
-        "imageAlt": ""
+        "imageAlt": "Un raton laveur, les pattes avant écartées de chaque côté et la gueule légèrement ouverte, face à l'objectif, sur les genoux d'une personne. Un tissu à motifs roses et blancs et un tissu vert sont en arrière-plan."
       },
-      "image": "images/road.jpg"
+      "image": "images/road.webp"
     },
     {
       "url": "https://x.com/MaggotX66/status/2117306463773393124",
@@ -480,15 +480,15 @@
         "dateLabel": "2 Nov 2026",
         "headline": "A WAY HOME: MONT-BLANC NOW, MONTRÉAL NEXT",
         "blurb": "After Pantelis he named a temporary rehab in Mont-Blanc, with coaching from Refuge Nymous, Construction A4, and his mom. Up to 15 animals, he has said.",
-        "imageAlt": ""
+        "imageAlt": "A raccoon held up in front of a microphone, beside a man with curly grey hair and a grey beard who wears black headphones and a blue plaid shirt, against a blue wall."
       },
       "fr": {
         "dateLabel": "2 nov. 2026",
         "headline": "UN CHEMIN VERS LA MAISON : MONT-BLANC D'ABORD, MONTRÉAL ENSUITE",
         "blurb": "Après Pantelis, il a nommé un refuge temporaire à Mont-Blanc, avec les conseils du Refuge Nymous, de Construction A4 et de sa mère. Jusqu'à 15 animaux, a-t-il dit.",
-        "imageAlt": ""
+        "imageAlt": "Un raton laveur tenu devant un micro, à côté d'un homme aux cheveux gris bouclés et à la barbe grise, qui porte un casque noir et une chemise à carreaux bleue, devant un mur bleu."
       },
-      "image": "images/pantelis.jpg"
+      "image": "images/pantelis.webp"
     },
     {
       "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
@@ -547,7 +547,7 @@
         "blurb": "Il dit avoir trouvé Pepper blessé sur un chantier, et que Pepper et la mère ont été touchés par une arbalète. À chaque remise en liberté, Pepper revenait.",
         "imageAlt": "Louka Berman tient Pepper dehors. C’est sa photo de profil, pas une photo de presse."
       },
-      "image": "images/avatar.jpg"
+      "image": "images/avatar.webp"
     }
   ],
   "latest": [

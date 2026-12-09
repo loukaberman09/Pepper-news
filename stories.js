@@ -1,7 +1,10 @@
-/* Renders Pepper News from stories.json (English + Québec French). */
+/* Renders Pepper News from stories.json (English, Québec French, Mexican Spanish). */
 (function () {
-  var lang = (document.documentElement.lang || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
-  var assetBase = lang === "fr" ? "../" : "";
+  var htmlLang = (document.documentElement.lang || "en").toLowerCase();
+  var lang = "en";
+  if (htmlLang.indexOf("fr") === 0) lang = "fr";
+  else if (htmlLang.indexOf("es") === 0) lang = "es";
+  var assetBase = lang === "en" ? "" : "../";
 
   function esc(value) {
     return String(value == null ? "" : value)
@@ -14,9 +17,22 @@
   function pick(obj, key) {
     if (!obj) return "";
     if (obj[lang] != null && typeof obj[lang] === "object" && key) return obj[lang][key] || "";
-    if (key && obj[key] != null && typeof obj[key] === "object") return obj[key][lang] || "";
+    if (key && obj[key] != null && typeof obj[key] === "object") {
+      if (obj[key][lang]) return obj[key][lang];
+      if (lang !== "es" && obj[key].en) return obj[key].en;
+      return "";
+    }
     if (obj[lang] != null && typeof obj[lang] === "string") return obj[lang];
+    if (lang === "es") return "";
     return obj[key] || "";
+  }
+
+  function str(item) {
+    if (!item) return "";
+    if (typeof item === "string") return item;
+    if (item[lang]) return item[lang];
+    if (lang !== "es" && item.en) return item.en;
+    return "";
   }
 
   function imgPath(src) {
@@ -182,7 +198,9 @@
   function render(data) {
     if (data.ticker) {
       fill("js-ticker", data.ticker.map(function (item) {
-        return '<span class="support-bar__msg">' + esc(item[lang] || "") + "</span>";
+        var msg = str(item);
+        if (!msg) return "";
+        return '<span class="support-bar__msg">' + esc(msg) + "</span>";
       }).join(""));
     }
 
@@ -190,22 +208,27 @@
       var btn = document.getElementById("js-buy");
       if (btn) {
         btn.href = data.buyButton.url;
-        btn.textContent = data.buyButton[lang] || data.buyButton.en;
+        var buyLabel = str(data.buyButton);
+        if (buyLabel) btn.textContent = buyLabel;
       }
     }
 
     if (data.network) {
       fill("js-network", data.network.map(function (item) {
+        var label = str(item);
+        if (!label) return "";
         var cls = item.current ? ' class="on"' : "";
-        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
       setupNetworkTicker();
     }
 
     if (data.sectionNav) {
       fill("js-section-nav", data.sectionNav.map(function (item) {
+        var label = str(item);
+        if (!label) return "";
         var cls = item.className ? ' class="' + esc(item.className) + '"' : "";
-        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        return "<a" + cls + ' href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
     }
 
@@ -228,23 +251,29 @@
 
     if (data.hotTopics) {
       fill("js-hot-links", data.hotTopics.map(function (item) {
-        return '<a href="' + esc(item.url) + '">' + esc(item[lang] || "") + "</a>";
+        var label = str(item);
+        if (!label) return "";
+        return '<a href="' + esc(item.url) + '">' + esc(label) + "</a>";
       }).join(""));
     }
 
     if (data.watch) {
       fill("js-watch", data.watch.map(function (item) {
+        var headline = pick(item, "headline");
+        if (!headline) return "";
         var imgClass = item.imageClass ? ' class="' + esc(item.imageClass) + '"' : "";
         var related = (item.related || []).map(function (rel) {
-          return "<li><a href=\"" + esc(rel.url) + "\">" + esc(rel[lang] || "") + "</a></li>";
+          var label = str(rel);
+          if (!label) return "";
+          return "<li><a href=\"" + esc(rel.url) + "\">" + esc(label) + "</a></li>";
         }).join("");
         return "<article>" +
           '<a class="m" href="' + esc(item.url) + '">' +
             "<img" + imgClass + ' src="' + esc(imgPath(item.image)) + '" alt="' + esc(pick(item, "imageAlt")) + '">' +
             '<p class="kicker"><span>' + esc(pick(item, "kicker")) + "</span></p>" +
           "</a>" +
-          "<h3><a href=\"" + esc(item.url) + "\">" + esc(pick(item, "headline")) + "</a></h3>" +
-          '<ul class="related">' + related + "</ul>" +
+          "<h3><a href=\"" + esc(item.url) + "\">" + esc(headline) + "</a></h3>" +
+          (related ? '<ul class="related">' + related + "</ul>" : "") +
         "</article>";
       }).join(""));
     }
@@ -264,7 +293,8 @@
 
     if (data.stories) {
       fill("js-river", sortStoriesNewestFirst(data.stories).map(function (item) {
-        var loc = item[lang] || item.en || {};
+        var loc = item[lang] || (lang === "es" ? null : (item.en || null));
+        if (!loc || !loc.headline) return "";
         var hasImage = !!item.image;
         var img = hasImage
           ? '<img src="' + esc(imgPath(item.image)) + '" alt="' + esc(loc.imageAlt || "") + '">'
@@ -275,7 +305,7 @@
           "<div>" +
             '<time datetime="' + esc(item.datetime || "") + '">' + esc(loc.dateLabel || "") + "</time>" +
             "<h3>" + esc(loc.headline || "") + "</h3>" +
-            "<p>" + esc(loc.blurb || "") + "</p>" +
+            (loc.blurb ? "<p>" + esc(loc.blurb) + "</p>" : "") +
           "</div>" +
         "</a>";
       }).join(""));
@@ -283,7 +313,8 @@
 
     if (data.latest) {
       fill("js-latest", data.latest.map(function (item) {
-        var loc = item[lang] || item.en || {};
+        var loc = item[lang] || (lang === "es" ? null : (item.en || null));
+        if (!loc || !loc.label) return "";
         return "<li><a href=\"" + esc(item.url) + "\"><time>" + esc(loc.dateLabel || "") + "</time>" + esc(loc.label || "") + "</a></li>";
       }).join(""));
     }

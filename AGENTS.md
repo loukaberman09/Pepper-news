@@ -127,15 +127,16 @@ Clock (America/Toronto) and “Copy contract” button — **do not modify** unl
 
 ---
 
-## 5. Bilingual rule
+## 5. Languages
 
-Every content change in `index.html` requires a matching update in `fr/index.html`:
+Every content change in `index.html` requires a matching update in `fr/index.html` and `es/index.html`:
 
 - Same URLs and `datetime` values
 - Translated visible text (headlines, dek, tickers, buttons, alt text, footer)
-- Image paths: EN `images/foo.jpg` → FR `../images/foo.jpg`
+- Image paths: EN `images/foo.jpg` → FR and ES `../images/foo.jpg`
+- French is Québec French. Spanish is Mexican Spanish (`lang="es-MX"`), in `es/index.html` and in `stories.json` `"es"` fields. Pepper is «él».
 
-Read both files side by side before opening a PR.
+Read the pages side by side before opening a PR.
 
 ---
 

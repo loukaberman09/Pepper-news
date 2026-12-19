@@ -2,9 +2,11 @@
 
 You only need to edit **one file**: `stories.json`.
 
-Add both the English and the Québec French wording in that same entry, so the two languages stay in sync. Do not add a story unless it is a confirmed fact (from Louka, or from a linked news article or his public post).
+Add the English, Québec French, and Mexican Spanish wording in that same entry, so the three languages stay in sync. Do not add a story unless it is a confirmed fact (from Louka, or from a linked news article or his public post).
 
-Do not invent quotes, dates, dollar amounts, or court outcomes.
+Spanish goes in an `"es"` object (Mexican Spanish, es-MX). Pepper is «él». Location: au Québec / in Québec / en Québec only. Do not say Louka owns Pepper, and do not name relatives. If a line cannot be published without breaking those rules, leave that line out instead of rewriting it.
+
+Do not invent quotes, dates, or dollar amounts.
 
 ---
 
@@ -48,6 +50,7 @@ At the top of the `"stories"` list, just after `"stories": [`, paste a new block
 ```
 
 - Put this **above** the older stories. Newest first.
+- Add an `"es"` object with the same fields, in Mexican Spanish. Pepper is «él».
 - `url` is the source people go to when they tap the row (an X post or a news article).
 - If you do not have a photo, delete the `"image"` line and the two `"imageAlt"` lines.
 - If you add a photo, upload it to the `images/` folder first, then use `images/your-photo.jpg` in the entry.
@@ -82,7 +85,7 @@ If you change the lead, you can also update the `"meta"` titles at the top of th
 ## Checklist
 
 - [ ] The fact is confirmed, and the `url` points at the source
-- [ ] English and French are both filled in
+- [ ] English, French, and Spanish are filled in (or a Spanish line is left out on purpose under the rules above)
 - [ ] Newest item is at the top
 - [ ] No invented quotes, amounts, or dates
 - [ ] The live English and French pages look right after a minute

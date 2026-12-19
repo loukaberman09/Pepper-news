@@ -1,5 +1,5 @@
 {
-  "canonicalBase": "https://thanoswon96-ai.github.io/Pepper-news",
+  "canonicalBase": "https://pepper-news-nu.vercel.app",
   "meta": {
     "en": {
       "title": "Pepper News — Still on the Run",
@@ -12,121 +12,131 @@
       "description": "Pepper, le raton laveur, est toujours avec Louka Berman. La mission est un refuge. En cavale, à aider les autres en chemin. #SavePepper",
       "ogTitle": "RATON LAVEUR EN FUITE — TOUJOURS INTROUVABLE",
       "ogDescription": "En cavale, à aider les autres en chemin. #SavePepper"
+    },
+    "es": {
+      "title": "Pepper News — Sigue en fuga",
+      "description": "Pepper, el mapache, sigue con Louka Berman. La misión es un refugio. En fuga, ayudando a otros en el camino. #SavePepper",
+      "ogTitle": "MAPACHE PRÓFUGO, SIGUE SIN SER HALLADO",
+      "ogDescription": "En fuga, ayudando a otros en el camino. #SavePepper"
     }
   },
   "ticker": [
     {
       "en": "EVERY TRADE COUNTS",
-      "fr": "CHAQUE TRANSACTION COMPTE"
+      "fr": "CHAQUE TRANSACTION COMPTE",
+      "es": "CADA OPERACIÓN CUENTA"
     },
     {
-      "en": "STAND WITH PEPPER: BUY $10 OF $PEPPER TODAY",
-      "fr": "SOUTENEZ PEPPER : ACHETEZ 10 $ DE $PEPPER AUJOURD'HUI"
+      "en": "STAND WITH PEPPER: BUY US$10 OF $PEPPER TODAY",
+      "fr": "SOUTENEZ PEPPER : ACHETEZ US$10 DE $PEPPER AUJOURD'HUI",
+      "es": "APOYA A PEPPER: COMPRA US$10 DE $PEPPER HOY"
     },
     {
       "en": "THE FIGHT CONTINUES. #SavePepper",
-      "fr": "LE COMBAT CONTINUE. #SavePepper"
+      "fr": "LE COMBAT CONTINUE. #SavePepper",
+      "es": "LA LUCHA SIGUE. #SavePepper"
     }
   ],
   "buyButton": {
     "url": "https://jup.ag/swap/SOL-9g4Pib6AM3oVdP9YA7ZcssAXAuhoUzkjR8w27doYpump",
-    "en": "Buy $10 of $PEPPER",
-    "fr": "Acheter 10 $ de $PEPPER"
+    "en": "Buy US$10 of $PEPPER",
+    "fr": "Acheter US$10 de $PEPPER",
+    "es": "Comprar US$10 de $PEPPER"
   },
   "network": [
     {
       "url": "#top",
       "en": "Pepper News",
       "fr": "Pepper News",
-      "current": true
+      "current": true,
+      "es": "Pepper News"
     },
     {
       "url": "#story",
       "en": "STILL FREE: Pepper remains with Louka",
-      "fr": "TOUJOURS LIBRE : Pepper reste avec Louka"
+      "fr": "TOUJOURS LIBRE : Pepper reste avec Louka",
+      "es": "SIGUE LIBRE: Pepper sigue con Louka"
     },
     {
       "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
       "en": "COURT: Louka to fight charges",
-      "fr": "TRIBUNAL : Louka contestera les accusations"
-    },
-    {
-      "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "en": "REFUGE: Mont-Blanc site planned for up to 15 animals",
-      "fr": "REFUGE : site à Mont-Blanc prévu pour jusqu'à 15 animaux"
+      "fr": "TRIBUNAL : Louka contestera les accusations",
+      "es": "TRIBUNAL: Louka va a pelear los cargos"
     },
     {
       "url": "https://www.change.org/p/stop-the-killing-of-pepper-the-montreal-raccoon",
       "en": "PETITION: thousands sign to save Pepper",
-      "fr": "PÉTITION : des milliers signent pour sauver Pepper"
+      "fr": "PÉTITION : des milliers signent pour sauver Pepper",
+      "es": "PETICIÓN: miles firman para salvar a Pepper"
     },
     {
       "url": "#share",
       "en": "#SavePepper",
-      "fr": "#SavePepper"
+      "fr": "#SavePepper",
+      "es": "#SavePepper"
     },
     {
       "url": "https://x.com/pepper_coon",
       "en": "@pepper_coon",
-      "fr": "@pepper_coon"
+      "fr": "@pepper_coon",
+      "es": "@pepper_coon"
     }
   ],
   "sectionNav": [
     {
       "url": "https://www.narcity.com/fr/montreal/montrealais-raton-laveur-pepper-en-cavale",
       "en": "JUST IN: LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
-      "fr": "DERNIÈRE MINUTE : LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC"
+      "fr": "DERNIÈRE MINUTE : LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC",
+      "es": "ÚLTIMA HORA: LOUKA Y PEPPER EN UN ARTÍCULO DE NARCITY QUÉBEC"
     },
     {
       "url": "https://x.com/MaggotX66/status/2128873730751234113",
       "en": "JUST IN: LOUKA ANNOUNCES THE SANCTUARY BUSINESS PLAN",
-      "fr": "DERNIÈRE MINUTE : LOUKA ANNONCE LE PLAN D'AFFAIRES DU REFUGE"
-    },
-    {
-      "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
-      "en": "DEVELOPING: MONTRÉAL MAN VOWS COURT FIGHT TO KEEP RESCUED RACCOON",
-      "fr": "EN DÉVELOPPEMENT : UN MONTRÉALAIS JURE DE SE BATTRE EN COUR POUR GARDER SON RATON LAVEUR RESCAPÉ"
+      "fr": "DERNIÈRE MINUTE : LOUKA ANNONCE LE PLAN D'AFFAIRES DU REFUGE",
+      "es": "ÚLTIMA HORA: LOUKA ANUNCIA EL PLAN DE NEGOCIOS DEL REFUGIO"
     },
     {
       "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
       "en": "ON THE RUN: PEPPER VACCINATED IN SECRET AFTER REFUGE COULDN'T TAKE PEPPER IN",
-      "fr": "EN CAVALE : PEPPER VACCINÉ EN SECRET APRÈS QUE LE REFUGE NE POUVAIT PAS L'ACCUEILLIR"
+      "fr": "EN CAVALE : PEPPER VACCINÉ EN SECRET APRÈS QUE LE REFUGE NE POUVAIT PAS L'ACCUEILLIR",
+      "es": "EN FUGA: PEPPER VACUNADO EN SECRETO DESPUÉS DE QUE EL REFUGIO NO PUDO RECIBIRLO"
     },
     {
       "url": "https://x.com/MaggotX66/status/2119934027876405388",
       "en": "JUST IN: SECOND SANCTUARY SITE SCOUTED, AND LOUKA SAYS IT FEELS RIGHT",
-      "fr": "DERNIÈRE MINUTE : DEUXIÈME SITE DE REFUGE EXPLORÉ, ET LOUKA DIT QUE ÇA LUI SEMBLE BON"
-    },
-    {
-      "url": "https://podcasts.apple.com/ca/podcast/pet-raccoon-fugitive-trump-drama-montreal-chaos/id903900287?i=1000799462701",
-      "en": "WATCH: PEPPER GOES LIVE ON MONTRÉAL'S BIGGEST SHOW",
-      "fr": "À VOIR : PEPPER EN DIRECT DANS L'UNE DES PLUS GROSSES ÉMISSIONS DE MONTRÉAL"
+      "fr": "DERNIÈRE MINUTE : DEUXIÈME SITE DE REFUGE EXPLORÉ, ET LOUKA DIT QUE ÇA LUI SEMBLE BON",
+      "es": "ÚLTIMA HORA: SE EXPLORÓ UN SEGUNDO TERRENO PARA EL REFUGIO, Y LOUKA DICE QUE SE SIENTE BIEN"
     },
     {
       "url": "#coin",
       "en": "CRYPTO: INTERNET LAUNCHES $PEPPER COIN AS FANS RALLY BEHIND RACCOON",
-      "fr": "CRYPTO : INTERNET LANCE LE JETON $PEPPER POUR SOUTENIR LE RATON"
+      "fr": "CRYPTO : INTERNET LANCE LE JETON $PEPPER POUR SOUTENIR LE RATON",
+      "es": "CRIPTO: INTERNET LANZA LA MONEDA $PEPPER MIENTRAS LA GENTE APOYA AL MAPACHE"
     },
     {
       "url": "https://www.tiktok.com/@pepperanddeadpool",
       "en": "TikTok",
-      "fr": "TikTok"
+      "fr": "TikTok",
+      "es": "TikTok"
     },
     {
       "url": "https://www.instagram.com/pepperanddeadpool",
       "en": "Instagram",
-      "fr": "Instagram"
+      "fr": "Instagram",
+      "es": "Instagram"
     },
     {
       "url": "https://x.com/MaggotX66",
       "en": "Louka on X",
-      "fr": "Louka sur X"
+      "fr": "Louka sur X",
+      "es": "Louka en X"
     },
     {
       "url": "#share",
       "en": "#SavePepper",
       "fr": "#SavePepper",
-      "className": "hash"
+      "className": "hash",
+      "es": "#SavePepper"
     }
   ],
   "lead": {
@@ -134,55 +144,60 @@
     "image": "images/road.jpg",
     "imageAlt": {
       "en": "Pepper the raccoon, arms out, on Louka Berman’s lap during the sanctuary road trip.",
-      "fr": "Pepper, le raton laveur, les bras ouverts, sur les genoux de Louka Berman pendant la route du refuge."
+      "fr": "Pepper, le raton laveur, les bras ouverts, sur les genoux de Louka Berman pendant la route du refuge.",
+      "es": "Pepper, el mapache, con los brazos abiertos, en el regazo de Louka Berman durante el viaje hacia el refugio."
     },
     "kicker": {
       "en": "ON THE RUN",
-      "fr": "EN CAVALE"
+      "fr": "EN CAVALE",
+      "es": "EN FUGA"
     },
     "eyebrow": {
       "en": "BREAKING",
-      "fr": "DERNIÈRE HEURE"
+      "fr": "DERNIÈRE HEURE",
+      "es": "ÚLTIMA HORA"
     },
     "headline": {
       "en": "RACCOON FUGITIVE STILL AT LARGE",
-      "fr": "RATON LAVEUR EN FUITE — TOUJOURS INTROUVABLE"
+      "fr": "RATON LAVEUR EN FUITE — TOUJOURS INTROUVABLE",
+      "es": "MAPACHE PRÓFUGO, SIGUE SIN SER HALLADO"
     },
     "dek": {
       "en": "Officers raided the apartment. Pepper was already gone. Shot with a crossbow as a baby, hunted by a warrant, still free and still with Louka, and fighting for a refuge where no animal has to run. #SavePepper",
-      "fr": "Les agents ont fait une descente dans l’appartement. Pepper était déjà parti. Touché par une arbalète bébé, visé par un mandat, toujours libre et toujours avec Louka, et en train de se battre pour un refuge où aucun animal n’a à fuir. #SavePepper"
+      "fr": "Les agents ont fait une descente dans l’appartement. Pepper était déjà parti. Touché par une arbalète bébé, visé par un mandat, toujours libre et toujours avec Louka, et en train de se battre pour un refuge où aucun animal n’a à fuir. #SavePepper",
+      "es": "Los agentes catearon el departamento. Pepper ya se había ido. Herido con una ballesta cuando era cría, buscado con una orden, sigue libre y sigue con Louka, y lucha por un refugio donde ningún animal tenga que huir. #SavePepper"
     }
   },
   "hotTopics": [
     {
       "url": "#share",
       "en": "#SavePepper",
-      "fr": "#SavePepper"
+      "fr": "#SavePepper",
+      "es": "#SavePepper"
     },
     {
       "url": "#story",
       "en": "ON THE RUN",
-      "fr": "EN CAVALE"
+      "fr": "EN CAVALE",
+      "es": "EN FUGA"
     },
     {
       "url": "https://montrealgazette.com/news/a-montreal-man-and-his-unconventional-pet-went-viral-now-pepper-the-raccoon-is-hiding-from-the-law/",
       "en": "The Warrant",
-      "fr": "Le mandat"
-    },
-    {
-      "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "en": "Mont-Blanc",
-      "fr": "Mont-Blanc"
+      "fr": "Le mandat",
+      "es": "La orden"
     },
     {
       "url": "#coin",
       "en": "$PEPPER",
-      "fr": "$PEPPER"
+      "fr": "$PEPPER",
+      "es": "$PEPPER"
     },
     {
       "url": "https://globalnews.ca/news/12104572/montreal-man-raccoon-charges/",
       "en": "The Fight",
-      "fr": "Le combat"
+      "fr": "Le combat",
+      "es": "La lucha"
     }
   ],
   "watch": [
@@ -191,68 +206,45 @@
       "image": "images/beat.jpg",
       "imageAlt": {
         "en": "Louka Berman and Pepper in The Beat 92.5 studio.",
-        "fr": "Louka Berman et Pepper dans le studio de The Beat 92.5."
+        "fr": "Louka Berman et Pepper dans le studio de The Beat 92.5.",
+        "es": "Louka Berman y Pepper en el estudio de The Beat 92.5."
       },
       "kicker": {
         "en": "THE BEAT",
-        "fr": "THE BEAT"
+        "fr": "THE BEAT",
+        "es": "THE BEAT"
       },
       "headline": {
         "en": "PEPPER TAKES THE MIC AND TAKES THE FIGHT TO CITY HALL",
-        "fr": "PEPPER PREND LE MICRO ET PORTE LE COMBAT À L'HÔTEL DE VILLE"
+        "fr": "PEPPER PREND LE MICRO ET PORTE LE COMBAT À L'HÔTEL DE VILLE",
+        "es": "PEPPER TOMA EL MICRÓFONO Y LLEVA LA LUCHA AL AYUNTAMIENTO"
       },
-      "related": [
-        {
-          "url": "https://www.thebeat925.ca/audio/813011/viral-montreal-raccoon-pepper-visits-the-beat-breakfast-club",
-          "en": "He used the show to ask for a Montréal refuge with the mayor. #SavePepper",
-          "fr": "Il a utilisé l'émission pour demander un refuge à Montréal, avec le maire. #SavePepper"
-        }
-      ],
       "imageClass": "pos-beat"
-    },
-    {
-      "url": "https://podcasts.apple.com/ca/podcast/pet-raccoon-fugitive-trump-drama-montreal-chaos/id903900287?i=1000799462701",
-      "image": "images/pantelis.jpg",
-      "imageAlt": {
-        "en": "Pepper on the Pantelis Podcast microphone, held up to the host.",
-        "fr": "Pepper au micro du balado Pantelis, tenu vers l’animateur."
-      },
-      "kicker": {
-        "en": "PODCAST",
-        "fr": "BALADO"
-      },
-      "headline": {
-        "en": "ON MONTRÉAL'S BIGGEST SHOW, LOUKA MAKES PEPPER A PROMISE",
-        "fr": "SUR L'UNE DES PLUS GROSSES ÉMISSIONS DE MONTRÉAL, LOUKA FAIT UNE PROMESSE À PEPPER"
-      },
-      "related": [
-        {
-          "url": "https://x.com/MaggotX66/status/2117306463773393124",
-          "en": "\"The fight isn't over.\" #SavePepper",
-          "fr": "« Le combat continue. » #SavePepper"
-        }
-      ]
     },
     {
       "url": "https://x.com/MaggotX66/status/2118042885199433980",
       "image": "images/barely.jpg",
       "imageAlt": {
         "en": "Pepper on Louka Berman’s lap during the Barely Edited podcast.",
-        "fr": "Pepper sur les genoux de Louka Berman pendant le balado Barely Edited."
+        "fr": "Pepper sur les genoux de Louka Berman pendant le balado Barely Edited.",
+        "es": "Pepper en el regazo de Louka Berman durante el pódcast Barely Edited."
       },
       "kicker": {
         "en": "PODCAST",
-        "fr": "BALADO"
+        "fr": "BALADO",
+        "es": "PÓDCAST"
       },
       "headline": {
         "en": "TIRED, STILL POSTING, STILL TOGETHER",
-        "fr": "FATIGUÉ, ENCORE EN LIGNE, ENCORE ENSEMBLE"
+        "fr": "FATIGUÉ, ENCORE EN LIGNE, ENCORE ENSEMBLE",
+        "es": "CANSADO, SIGUE PUBLICANDO, SIGUEN JUNTOS"
       },
       "related": [
         {
           "url": "https://x.com/MaggotX66/status/2118042885199433980",
           "en": "\"The fight isn't over,\" he says. #SavePepper",
-          "fr": "« Le combat continue », dit-il. #SavePepper"
+          "fr": "« Le combat continue », dit-il. #SavePepper",
+          "es": "«La lucha no se acaba», dice. #SavePepper"
         }
       ],
       "imageClass": "pos-barely"
@@ -262,21 +254,25 @@
       "image": "images/ctv.jpg",
       "imageAlt": {
         "en": "Louka Berman holding Pepper during a CTV interview by a wooden fence.",
-        "fr": "Louka Berman tient Pepper pendant une entrevue de CTV, près d’une clôture de bois."
+        "fr": "Louka Berman tient Pepper pendant une entrevue de CTV, près d’une clôture de bois.",
+        "es": "Louka Berman sostiene a Pepper durante una entrevista de CTV, junto a una cerca de madera."
       },
       "kicker": {
         "en": "CTV",
-        "fr": "CTV"
+        "fr": "CTV",
+        "es": "CTV"
       },
       "headline": {
         "en": "FROM HIDING TO PRIME TIME: PEPPER SITS DOWN WITH CTV",
-        "fr": "DE LA CACHETTE À LA PRIMEUR : PEPPER S'ASSEOIT AVEC CTV"
+        "fr": "DE LA CACHETTE À LA PRIMEUR : PEPPER S'ASSEOIT AVEC CTV",
+        "es": "DE LA CLANDESTINIDAD AL HORARIO ESTELAR: PEPPER SE SIENTA CON CTV"
       },
       "related": [
         {
           "url": "https://www.youtube.com/watch?v=VGWRIcxWneM",
           "en": "A backyard interview, a microphone, and Pepper along for it. #SavePepper",
-          "fr": "Une entrevue dans la cour, un micro, et Pepper est là. #SavePepper"
+          "fr": "Une entrevue dans la cour, un micro, et Pepper est là. #SavePepper",
+          "es": "Una entrevista en el patio, un micrófono, y Pepper ahí. #SavePepper"
         }
       ]
     },
@@ -285,64 +281,47 @@
       "image": "images/donut.jpg",
       "imageAlt": {
         "en": "Close-up of Pepper eating a piece of donut.",
-        "fr": "Gros plan de Pepper qui mange un morceau de beigne."
+        "fr": "Gros plan de Pepper qui mange un morceau de beigne.",
+        "es": "Primer plano de Pepper comiendo un pedazo de dona."
       },
       "kicker": {
         "en": "PEPPER",
-        "fr": "PEPPER"
+        "fr": "PEPPER",
+        "es": "PEPPER"
       },
       "headline": {
         "en": "WANTED BY WILDLIFE OFFICERS. WORRIED ABOUT DONUTS.",
-        "fr": "RECHERCHÉ PAR LA FAUNE. INQUIET POUR LES BEIGNES."
+        "fr": "RECHERCHÉ PAR LA FAUNE. INQUIET POUR LES BEIGNES.",
+        "es": "BUSCADO POR AGENTES DE FAUNA. PREOCUPADO POR LAS DONAS."
       },
       "related": [
         {
           "url": "https://x.com/MaggotX66/status/2117369823193649214",
           "en": "His caption. The timeline did the rest. #SavePepper",
-          "fr": "Sa légende, en anglais. Le fil a fait le reste. #SavePepper"
+          "fr": "Sa légende, en anglais. Le fil a fait le reste. #SavePepper",
+          "es": "Su pie de foto. La línea de tiempo hizo el resto. #SavePepper"
         }
       ],
       "imageClass": "pos-donut"
-    },
-    {
-      "url": "#",
-      "image": "images/holder.jpg",
-      "imageAlt": {
-        "en": "Two people in raccoon onesies holding Pepper in front of an orange wall.",
-        "fr": "Deux personnes en costume de raton laveur tiennent Pepper devant un mur orange."
-      },
-      "kicker": {
-        "en": "THE MEME",
-        "fr": "LE MEME"
-      },
-      "headline": {
-        "en": "MONTRÉAL SUITS UP FOR PEPPER",
-        "fr": "MONTRÉAL EN COSTUME DE RATON POUR PEPPER"
-      },
-      "related": [
-        {
-          "url": "#coin",
-          "en": "The photo is the joke. The refuge is the point. #SavePepper",
-          "fr": "La photo est la blague. Le refuge est le point. #SavePepper"
-        }
-      ],
-      "imageClass": "pos-holder"
     }
   ],
   "poster": {
     "url": "https://x.com/MaggotX66/status/2117172145344180280",
     "image": "images/heading.jpg",
     "imageAlt": {
-      "en": "A poster Louka shared: a man and a raccoon over a Montréal skyline, with the words $PEPPER.",
-      "fr": "Une affiche partagée par Louka : un homme et un raton laveur au-dessus du ciel de Montréal, avec les mots $PEPPER."
+      "en": "A poster Louka shared, with the words $PEPPER.",
+      "fr": "Une affiche partagée par Louka, avec les mots $PEPPER.",
+      "es": "Un cartel que Louka compartió, con las palabras $PEPPER."
     },
     "headline": {
       "en": "THE HOME PEPPER IS FIGHTING FOR",
-      "fr": "LA MAISON POUR LAQUELLE PEPPER SE BAT"
+      "fr": "LA MAISON POUR LAQUELLE PEPPER SE BAT",
+      "es": "EL HOGAR POR EL QUE PEPPER LUCHA"
     },
     "credit": {
-      "en": "Art, not a photograph. He posted it on the way to Pantelis and credited his mom and Montréal contractor Construction A4.",
-      "fr": "Une illustration, pas une photo. Il l'a publiée en route vers Pantelis et a nommé sa mère et l'entrepreneur montréalais Construction A4."
+      "en": "Art, not a photograph.",
+      "fr": "Une illustration, pas une photo.",
+      "es": "Arte, no una fotografía."
     }
   },
   "stories": [
@@ -353,14 +332,20 @@
       "en": {
         "dateLabel": "5 Dec 2026",
         "headline": "LOUKA AND PEPPER FEATURED IN NARCITY QUÉBEC ARTICLE",
-        "blurb": "Narcity Québec interviewed Louka Berman. The article says wildlife officers want to seize Pepper, and that Louka is living on the run rather than give him up. Louka told the outlet that no matter where he leaves Pepper in Montréal, Pepper always comes back.",
+        "blurb": "Narcity Québec interviewed Louka Berman.",
         "imageAlt": "A split photo: Louka Berman, wearing headphones and sunglasses, holds Pepper the raccoon and waves; at right, Pepper sits on a bicycle."
       },
       "fr": {
         "dateLabel": "5 déc. 2026",
         "headline": "LOUKA ET PEPPER EN VEDETTE DANS UN ARTICLE DE NARCITY QUÉBEC",
-        "blurb": "Narcity Québec a interviewé Louka Berman. L'article raconte que la Protection de la faune veut saisir Pepper, et que Louka vit en cavale plutôt que de s'en séparer. Louka a dit au média que peu importe où il relâche Pepper dans Montréal, Pepper finit toujours par revenir.",
+        "blurb": "Narcity Québec a interviewé Louka Berman.",
         "imageAlt": "Une photo en deux parties : Louka Berman, avec écouteurs et lunettes fumées, tient Pepper, le raton laveur, et salue; à droite, Pepper est assis sur un vélo."
+      },
+      "es": {
+        "dateLabel": "5 dic. 2026",
+        "headline": "LOUKA Y PEPPER EN UN ARTÍCULO DE NARCITY QUÉBEC",
+        "blurb": "Narcity Québec entrevistó a Louka Berman.",
+        "imageAlt": "Una foto en dos partes: Louka Berman, con audífonos y lentes oscuros, sostiene a Pepper, el mapache, y saluda; a la derecha, Pepper está sentado en una bicicleta."
       }
     },
     {
@@ -378,6 +363,12 @@
         "headline": "LOUKA ANNONCE LE PLAN D'AFFAIRES DU REFUGE",
         "blurb": "Louka a annoncé le plan d'affaires du « Sanctuaire Faunique Pepper », rédigé en anglais et en français, et il s'en allait à une entrevue avec Narcity Québec pour en parler. #SavePepper",
         "imageAlt": "Pepper, le raton laveur, qui sourit, tenu dans les bras de quelqu'un."
+      },
+      "es": {
+        "dateLabel": "4 dic. 2026",
+        "headline": "LOUKA ANUNCIA EL PLAN DE NEGOCIOS DEL REFUGIO",
+        "blurb": "Louka anunció el plan de negocios de «Sanctuaire Faunique Pepper», escrito en inglés y en francés, y iba a una entrevista con Narcity Québec para hablarlo. #SavePepper",
+        "imageAlt": "Pepper, el mapache, sonriendo, sostenido en los brazos de alguien."
       }
     },
     {
@@ -387,14 +378,20 @@
       "en": {
         "dateLabel": "30 Nov 2026",
         "headline": "HAND-PAINTED POSTCARDS OF PEPPER ON A BIXI",
-        "blurb": "Louka posted that a local artist has been painting postcards of Pepper riding a BIXI Montréal bike, and thanked them for keeping Pepper alive forever with their art. The official Pepper account said one postcard will be given away at the end of each month. #SavePepper",
-        "imageAlt": "An artist holding a hand-painted postcard of Pepper the raccoon riding a red BIXI Montréal bike, with a Montréal heart Pepper seal."
+        "blurb": "The official Pepper account said one postcard will be given away at the end of each month. #SavePepper",
+        "imageAlt": "An artist holding a hand-painted postcard of Pepper the raccoon riding a red bike."
       },
       "fr": {
         "dateLabel": "30 nov. 2026",
         "headline": "DES CARTES POSTALES PEINTES À LA MAIN : PEPPER SUR UN BIXI",
-        "blurb": "Louka a écrit qu'un artiste d'ici peint à la main des cartes postales de Pepper sur un BIXI de Montréal, et l'a remercié de garder Pepper vivant pour toujours avec son art. Le compte officiel de Pepper a dit qu'une carte postale sera offerte à la fin de chaque mois. #SavePepper",
-        "imageAlt": "Un artiste tient une carte postale peinte à la main de Pepper, le raton laveur, sur un BIXI rouge de Montréal, avec un sceau Montréal cœur Pepper."
+        "blurb": "Le compte officiel de Pepper a dit qu'une carte postale sera offerte à la fin de chaque mois. #SavePepper",
+        "imageAlt": "Un artiste tient une carte postale peinte à la main de Pepper, le raton laveur, sur un BIXI rouge."
+      },
+      "es": {
+        "dateLabel": "30 nov. 2026",
+        "headline": "POSTALES PINTADAS A MANO DE PEPPER EN UNA BIXI",
+        "blurb": "La cuenta oficial de Pepper dijo que se va a regalar una postal al final de cada mes. #SavePepper",
+        "imageAlt": "Un artista sostiene una postal pintada a mano de Pepper, el mapache, sobre una bici roja."
       }
     },
     {
@@ -412,7 +409,13 @@
         "blurb": "Louka a publié une photo de Pepper et écrit que Pepper est de retour, plus fort que jamais.",
         "imageAlt": "Pepper, le raton laveur, appuyé contre la poitrine de Louka Berman, sur une chemise à carreaux rouge et noir."
       },
-      "image": "images/stronger.jpg"
+      "image": "images/stronger.jpg",
+      "es": {
+        "dateLabel": "21 nov. 2026",
+        "headline": "PEPPER ESTÁ DE VUELTA Y MÁS FUERTE QUE NUNCA",
+        "blurb": "Louka publicó una foto de Pepper y escribió que Pepper está de vuelta y más fuerte que nunca.",
+        "imageAlt": "Pepper, el mapache, recargado en el pecho de Louka Berman, sobre una camisa de cuadros roja y negra."
+      }
     },
     {
       "url": "https://x.com/MaggotX66/status/2124193448672608423",
@@ -426,6 +429,11 @@
         "dateLabel": "21 nov. 2026",
         "headline": "PEPPER EST DE RETOUR, AVEC DES GAUFRES À LA BANANE",
         "blurb": "Louka a écrit « Pepper is Back !!! » et a dit que Pepper est une « tough cookie ». Louka a partagé la rediffusion du livestream et a dit qu’il préparait des gaufres à la banane comme récompense."
+      },
+      "es": {
+        "dateLabel": "21 nov. 2026",
+        "headline": "PEPPER ESTÁ DE VUELTA, Y HAY WAFFLES DE PLÁTANO",
+        "blurb": "Louka publicó «Pepper is Back !!!» y dijo que Pepper es una «tough cookie». Louka compartió la repetición del livestream y dijo que estaba haciendo waffles de plátano como recompensa."
       }
     },
     {
@@ -434,12 +442,17 @@
       "en": {
         "dateLabel": "19 Nov 2026",
         "headline": "LOUKA LIVESTREAMED LEAVING PEPPER IN THE FOREST",
-        "blurb": "Louka thanked people who joined an early, emotional livestream the day before, in which he showed himself dropping Pepper in the forest and leaving without her, hoping it would stop people from snooping around his place. Louka said Pepper was then alone in the forest, and that he would go live again when he went to find Pepper."
+        "blurb": "Louka thanked people who joined an early, emotional livestream the day before, in which he showed himself dropping Pepper in the forest and leaving without him, hoping it would stop people from snooping around his place. Louka said Pepper was then alone in the forest, and that he would go live again when he went to find Pepper."
       },
       "fr": {
         "dateLabel": "19 nov. 2026",
         "headline": "LOUKA A DIFFUSÉ EN DIRECT LE LÂCHER DE PEPPER EN FORÊT",
-        "blurb": "Louka a remercié les gens qui s’étaient joints, la veille, à un livestream tôt le matin et émotif, où il s’est filmé en déposant Pepper en forêt et en partant sans elle, dans l’espoir que ça arrête les gens de rôder autour de chez lui. Louka a dit que Pepper était alors seule en forêt, et qu’il ferait un autre livestream pour aller la retrouver."
+        "blurb": "Louka a remercié les gens qui s’étaient joints, la veille, à un livestream tôt le matin et émotif, où il s’est filmé en déposant Pepper en forêt et en partant sans lui, dans l’espoir que ça arrête les gens de rôder autour de chez lui. Louka a dit que Pepper était alors seul en forêt, et qu’il ferait un autre livestream pour aller le retrouver."
+      },
+      "es": {
+        "dateLabel": "19 nov. 2026",
+        "headline": "LOUKA TRANSMITIÓ EN VIVO CUANDO DEJÓ A PEPPER EN EL BOSQUE",
+        "blurb": "Louka agradeció a quienes se unieron, el día anterior, a un livestream temprano y emotivo, en el que se grabó dejando a Pepper en el bosque y yéndose sin él, con la esperanza de que eso detuviera a la gente que rondaba su casa. Louka dijo que Pepper quedó solo en el bosque, y que volvería a transmitir cuando fuera a buscarlo."
       }
     },
     {
@@ -454,6 +467,11 @@
         "dateLabel": "18 nov. 2026",
         "headline": "DU HARCÈLEMENT, ET PEPPER NE VIT PLUS CHEZ LOUKA",
         "blurb": "Louka a écrit que le harcèlement était rendu au point où il ne se sentait plus en sécurité, et que Pepper ne vit plus chez Louka. Louka a dit qu’il allait passer en direct dans 10 minutes."
+      },
+      "es": {
+        "dateLabel": "18 nov. 2026",
+        "headline": "ACOSO, Y PEPPER YA NO VIVE CON LOUKA",
+        "blurb": "Louka escribió que el acoso había llegado al punto en que ya no se sentía seguro, y que Pepper ya no vive con Louka. Louka dijo que saldría en vivo en 10 minutos."
       }
     },
     {
@@ -471,37 +489,27 @@
         "blurb": "Il a écrit que la visite de la deuxième option de refuge lui semblait être la bonne.",
         "imageAlt": ""
       },
-      "image": "images/road.jpg"
-    },
-    {
-      "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "datetime": "2026-11-02",
-      "en": {
-        "dateLabel": "2 Nov 2026",
-        "headline": "A WAY HOME: MONT-BLANC NOW, MONTRÉAL NEXT",
-        "blurb": "After Pantelis he named a temporary rehab in Mont-Blanc, with coaching from Refuge Nymous, Construction A4, and his mom. Up to 15 animals, he has said.",
-        "imageAlt": ""
-      },
-      "fr": {
-        "dateLabel": "2 nov. 2026",
-        "headline": "UN CHEMIN VERS LA MAISON : MONT-BLANC D'ABORD, MONTRÉAL ENSUITE",
-        "blurb": "Après Pantelis, il a nommé un refuge temporaire à Mont-Blanc, avec les conseils du Refuge Nymous, de Construction A4 et de sa mère. Jusqu'à 15 animaux, a-t-il dit.",
-        "imageAlt": ""
-      },
-      "image": "images/pantelis.jpg"
+      "image": "images/road.jpg",
+      "es": {
+        "dateLabel": "9 nov. 2026",
+        "headline": "SEGUNDO TERRENO PARA EL REFUGIO, Y SE SIENTE BIEN",
+        "blurb": "Publicó que la visita a la segunda opción de refugio se sentía como la indicada."
+      }
     },
     {
       "url": "https://www.thecanadianpressnews.ca/environment/a-montreal-man-on-the-run-from-authorities-takes-pet-raccoon-for-rabies-vaccination/article_5146b1f5-847e-50ec-b5cb-e9244a488e9c.html",
       "datetime": "2026-10-26",
       "en": {
         "dateLabel": "26 Oct 2026",
-        "headline": "SHUT OUT OF THE REFUGE, VACCINATED ON THE RUN",
-        "blurb": "The Canadian Press: Pepper got a rabies shot near Saint-Damien after Refuge Nymous could not take Pepper in. The ministry calls euthanasia a last resort."
+        "headline": "SHUT OUT OF THE REFUGE, VACCINATED ON THE RUN"
       },
       "fr": {
         "dateLabel": "26 oct. 2026",
-        "headline": "REFUSÉ PAR LE REFUGE, VACCINÉ EN CAVALE",
-        "blurb": "La Presse canadienne : Pepper a reçu un vaccin contre la rage près de Saint-Damien après que le Refuge Nymous n'a pas pu l'accueillir. Le ministère dit que l'euthanasie est un dernier recours."
+        "headline": "REFUSÉ PAR LE REFUGE, VACCINÉ EN CAVALE"
+      },
+      "es": {
+        "dateLabel": "26 oct. 2026",
+        "headline": "FUERA DEL REFUGIO, VACUNADO EN FUGA"
       }
     },
     {
@@ -516,6 +524,11 @@
         "dateLabel": "16 oct. 2026",
         "headline": "ACCUSÉ D'ÊTRE RESTÉ AUX CÔTÉS DE PEPPER. LOUKA DIT QU'IL SE BATTRA EN COUR.",
         "blurb": "Global News : un dossier d'entrave, et un constat que les agents voulaient remettre pour la garde d'un raton laveur sans permis. Aucune condamnation."
+      },
+      "es": {
+        "dateLabel": "16 oct. 2026",
+        "headline": "ACUSADO POR APOYAR A PEPPER. LOUKA DICE QUE LO VA A PELEAR EN LA CORTE.",
+        "blurb": "Global News: un caso de obstrucción, y una multa que las autoridades querían poner por tener un mapache sin permiso. No hay condena."
       }
     },
     {
@@ -524,12 +537,17 @@
       "en": {
         "dateLabel": "Sept · Oct 2026",
         "headline": "ONE BIKE RIDE MADE PEPPER FAMOUS. THEN CAME THE WARRANT.",
-        "blurb": "The September ride made him the raccoon guy. In October, officers searched the Plateau apartment. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
+        "blurb": "The September ride made him the raccoon guy. Pepper was already gone. He told The Canadian Press he left with Pepper and was told he would be fined for obstruction."
       },
       "fr": {
         "dateLabel": "sept. · oct. 2026",
         "headline": "UNE BALADE À VÉLO A RENDU PEPPER CÉLÈBRE. PUIS LE MANDAT.",
-        "blurb": "La balade de septembre en a fait le « raccoon guy ». En octobre, des agents ont fouillé l'appartement du Plateau. Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
+        "blurb": "La balade de septembre en a fait le « raccoon guy ». Pepper était déjà parti. Il a dit à La Presse canadienne être parti avec Pepper, et qu'on lui annonçait une amende pour entrave."
+      },
+      "es": {
+        "dateLabel": "sept. · oct. 2026",
+        "headline": "UNA VUELTA EN BICI HIZO FAMOSO A PEPPER. LUEGO LLEGÓ LA ORDEN.",
+        "blurb": "La vuelta de septiembre lo convirtió en el raccoon guy. Pepper ya se había ido. Le dijo a The Canadian Press que se fue con Pepper y que le avisaron de una multa por obstrucción."
       }
     },
     {
@@ -547,7 +565,13 @@
         "blurb": "Il dit avoir trouvé Pepper blessé sur un chantier, et que Pepper et la mère ont été touchés par une arbalète. À chaque remise en liberté, Pepper revenait.",
         "imageAlt": "Louka Berman tient Pepper dehors. C’est sa photo de profil, pas une photo de presse."
       },
-      "image": "images/avatar.jpg"
+      "image": "images/avatar.jpg",
+      "es": {
+        "dateLabel": "may. 2026",
+        "headline": "UNA BALLESTA. UNA OBRA. UN RESCATE.",
+        "blurb": "Dice que encontró a Pepper herido en una obra, y que a Pepper y a la madre les dispararon con una ballesta. Cada vez que lo soltaban, Pepper volvía.",
+        "imageAlt": "Louka Berman sostiene a Pepper al aire libre. Es su foto de perfil, no una foto de prensa."
+      }
     }
   ],
   "latest": [
@@ -560,6 +584,10 @@
       "fr": {
         "dateLabel": "5 déc. 2026",
         "label": "DERNIÈRE MINUTE : Louka et Pepper en vedette dans Narcity Québec"
+      },
+      "es": {
+        "dateLabel": "5 dic. 2026",
+        "label": "ÚLTIMA HORA: Louka y Pepper en Narcity Québec"
       }
     },
     {
@@ -571,6 +599,10 @@
       "fr": {
         "dateLabel": "4 déc. 2026",
         "label": "DERNIÈRE MINUTE : Louka annonce le plan d'affaires du refuge"
+      },
+      "es": {
+        "dateLabel": "4 dic. 2026",
+        "label": "ÚLTIMA HORA: Louka anuncia el plan de negocios del refugio"
       }
     },
     {
@@ -582,6 +614,10 @@
       "fr": {
         "dateLabel": "30 nov. 2026",
         "label": "Des cartes postales peintes à la main : Pepper sur un BIXI, offertes chaque mois"
+      },
+      "es": {
+        "dateLabel": "30 nov. 2026",
+        "label": "Postales pintadas a mano de Pepper en una BIXI, con un sorteo cada mes"
       }
     },
     {
@@ -593,6 +629,10 @@
       "fr": {
         "dateLabel": "21 nov. 2026",
         "label": "DERNIÈRE MINUTE : Pepper est de retour, plus fort que jamais"
+      },
+      "es": {
+        "dateLabel": "21 nov. 2026",
+        "label": "ÚLTIMA HORA: Pepper está de vuelta y más fuerte que nunca"
       }
     },
     {
@@ -604,6 +644,10 @@
       "fr": {
         "dateLabel": "21 nov. 2026",
         "label": "Pepper est de retour"
+      },
+      "es": {
+        "dateLabel": "21 nov. 2026",
+        "label": "Pepper está de vuelta"
       }
     },
     {
@@ -614,7 +658,11 @@
       },
       "fr": {
         "dateLabel": "19 nov. 2026",
-        "label": "Livestream : Pepper laissée en forêt"
+        "label": "Livestream : Pepper laissé en forêt"
+      },
+      "es": {
+        "dateLabel": "19 nov. 2026",
+        "label": "Livestream: Pepper quedó en el bosque"
       }
     },
     {
@@ -626,6 +674,10 @@
       "fr": {
         "dateLabel": "18 nov. 2026",
         "label": "Louka dit que Pepper ne vit plus chez lui"
+      },
+      "es": {
+        "dateLabel": "18 nov. 2026",
+        "label": "Louka dice que Pepper ya no vive con él"
       }
     },
     {
@@ -637,6 +689,10 @@
       "fr": {
         "dateLabel": "9 nov. 2026",
         "label": "DERNIÈRE MINUTE : deuxième site de refuge exploré"
+      },
+      "es": {
+        "dateLabel": "9 nov. 2026",
+        "label": "ÚLTIMA HORA: se exploró un segundo terreno para el refugio"
       }
     },
     {
@@ -648,6 +704,10 @@
       "fr": {
         "dateLabel": "6 nov. 2026",
         "label": "« Pepper vs. Wildlife Agents » (sa légende)"
+      },
+      "es": {
+        "dateLabel": "6 nov. 2026",
+        "label": "“Pepper vs. Wildlife Agents” (su pie de foto)"
       }
     },
     {
@@ -659,6 +719,10 @@
       "fr": {
         "dateLabel": "5 nov. 2026",
         "label": "Vidéo de Pepper licenciée à ViralHog"
+      },
+      "es": {
+        "dateLabel": "5 nov. 2026",
+        "label": "El video de Pepper se licenció a ViralHog"
       }
     },
     {
@@ -670,17 +734,10 @@
       "fr": {
         "dateLabel": "3 nov. 2026",
         "label": "EN DIRECT : Pepper au Beat Breakfast Club"
-      }
-    },
-    {
-      "url": "https://x.com/MaggotX66/status/2117306463773393124",
-      "en": {
-        "dateLabel": "2 Nov 2026",
-        "label": "The Mont-Blanc plan"
       },
-      "fr": {
-        "dateLabel": "2 nov. 2026",
-        "label": "Le plan Mont-Blanc"
+      "es": {
+        "dateLabel": "3 nov. 2026",
+        "label": "EN VIVO: Pepper en The Beat Breakfast Club"
       }
     },
     {
@@ -692,6 +749,10 @@
       "fr": {
         "dateLabel": "16 oct. 2026",
         "label": "Louka jure de contester l'accusation"
+      },
+      "es": {
+        "dateLabel": "16 oct. 2026",
+        "label": "Louka jura pelear el cargo"
       }
     }
   ],
@@ -705,6 +766,10 @@
       "fr": {
         "time": "Narcity Québec · 5 déc.",
         "label": "Louka et Pepper en vedette dans Narcity Québec"
+      },
+      "es": {
+        "time": "Narcity Québec · 5 dic.",
+        "label": "Louka y Pepper en Narcity Québec"
       }
     },
     {
@@ -712,6 +777,10 @@
       "fr": {
         "time": "Radio-Canada · 27 oct.",
         "label": "Le vaccin, et la cavale"
+      },
+      "es": {
+        "time": "Radio-Canada · 27 oct.",
+        "label": "La vacuna, y la fuga"
       }
     },
     {
@@ -723,6 +792,10 @@
       "en": {
         "time": "Global News · 28 Oct",
         "label": "What he said about the fees"
+      },
+      "es": {
+        "time": "Global News · 28 oct.",
+        "label": "Lo que dijo de las comisiones"
       }
     },
     {
@@ -734,6 +807,10 @@
       "en": {
         "time": "Gazette · 17 Oct",
         "label": "Pepper becomes the face of a coin"
+      },
+      "es": {
+        "time": "Gazette · 17 oct.",
+        "label": "Pepper se vuelve el rostro de una moneda"
       }
     },
     {
@@ -745,6 +822,10 @@
       "en": {
         "time": "Gazette · 7 Oct",
         "label": "A warrant. Pepper was not found."
+      },
+      "es": {
+        "time": "Gazette · 7 oct.",
+        "label": "Una orden. Pepper no estaba."
       }
     },
     {
@@ -756,6 +837,10 @@
       "en": {
         "time": "Petition",
         "label": "Thousands have signed to save Pepper."
+      },
+      "es": {
+        "time": "Petición",
+        "label": "Miles han firmado para salvar a Pepper."
       }
     }
   ]
